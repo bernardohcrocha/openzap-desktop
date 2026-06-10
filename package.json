@@ -1,0 +1,18 @@
+{
+  "name": "openzap-desktop",
+  "version": "0.1.0",
+  "description": "OpenZap Desktop — WhatsApp bulk sender",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:web\" \"npm run dev:engine\" \"wait-on http://localhost:3000 && electron .\"",
+    "dev:web": "npm --prefix packages/web run dev",
+    "dev:engine": "npm --prefix packages/engine run dev",
+    "start": "electron .",
+    "install:all": "npm --prefix packages/web install && npm --prefix packages/engine install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "electron": "^31.0.0",
+    "wait-on": "^8.0.3"
+  }
+}

@@ -1,0 +1,1077 @@
+{
+  "metadata": {
+    "title": "OpenZap",
+    "description": "Create and manage WhatsApp campaigns at scale"
+  },
+  "contactMapping": {
+    "title": "Confirm mapping for {count} contacts",
+    "analyzing": "Detecting file columns...",
+    "phone": "Phone",
+    "name": "Full name",
+    "firstName": "First name",
+    "notMapped": "Do not map",
+    "customVariables": "Additional variables available in campaigns:",
+    "confirm": "Confirm columns",
+    "confirmed": "Columns confirmed",
+    "confirmBeforeImport": "Confirm the file columns before importing.",
+    "phoneRequired": "Select the phone column.",
+    "analysisError": "Could not analyze the columns.",
+    "confirmError": "Could not confirm the import.",
+    "reviewHelp": "Review what each column represents before importing.",
+    "sourceColumn": "File column",
+    "exampleValue": "Record example",
+    "mapAs": "Map as",
+    "customVariable": "Custom variable",
+    "ignoreColumn": "Ignore column",
+    "phoneMapped": "Phone identified in: <header>{header}</header>",
+    "firstNameDerived": "First name will be derived from: <header>{header}</header>",
+    "variablesCount": "{count} additional variables will be available in campaigns.",
+    "duplicateVariable": "Each custom variable must have a unique name.",
+    "stepDescription": "Step 2 of 2: review the detected columns and examples.",
+    "back": "Back",
+    "continue": "Continue"
+  },
+  "statusBadge": {
+    "active": "Active",
+    "paused": "Paused",
+    "draft": "Draft",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "expired": "Expired",
+    "sent": "Sent",
+    "sending": "Sending",
+    "pending": "Pending",
+    "failed": "Failed",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info",
+    "online": "Online",
+    "offline": "Offline",
+    "loading": "Loading",
+    "neutral": "Neutral",
+    "scheduled": "Scheduled"
+  },
+  "navbar": {
+    "brand": "OpenZap",
+    "campaigns": "Campaigns",
+    "lists": "Lists",
+    "connections": "WhatsApp",
+    "quickStart": "Quick Start",
+    "apiStatusChecking": "API",
+    "connectedNumbers": "Connected Numbers",
+    "online": "Online",
+    "disconnected": "Disconnected",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "updateAvailable": "Update available",
+    "updateVersion": "{version} available",
+    "updateNow": "Update now",
+    "updating": "Updating...",
+    "updateSuccess": "Updated successfully",
+    "updateError": "Update failed. Please try again.",
+    "developers": "API Keys"
+  },
+  "campaigns": {
+    "pageTitle": "Campaigns",
+    "pageDescription": "Manage and track your WhatsApp campaigns",
+    "newCampaign": "New Campaign",
+    "searchPlaceholder": "Search campaigns...",
+    "searchAriaLabel": "Search campaigns",
+    "status": {
+      "all": "All",
+      "active": "Active",
+      "completed": "Completed",
+      "scheduled": "Scheduled"
+    },
+    "table": {
+      "name": "Name",
+      "status": "Status",
+      "recipients": "Recipients",
+      "sentBy": "Sent By",
+      "progress": "Progress",
+      "interval": "Interval",
+      "createdAt": "Created At",
+      "actions": "Actions"
+    },
+    "progress": {
+      "sentOfTotal": "{sent}/{total}",
+      "failedSuffix": "({failed} failed)"
+    },
+    "emptyWithSearchTitle": "No campaigns found",
+    "emptyWithSearchDescription": "Try adjusting filters or search.",
+    "emptyTitle": "No campaigns",
+    "emptyDescription": "Create your first campaign to start sending messages.",
+    "emptyAction": "Create Campaign",
+    "actions": {
+      "start": "Start",
+      "pause": "Pause",
+      "resume": "Resume",
+      "deleteAriaLabel": "Remove campaign",
+      "startNow": "Start now",
+      "edit": "Edit",
+      "retryFailed": "Retry Failed"
+    },
+    "deleteDialog": {
+      "title": "Remove Campaign",
+      "description": "Are you sure you want to remove this campaign? All associated messages will be removed. This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Remove"
+    }
+  },
+  "campaignDetail": {
+    "backAriaLabel": "Back to campaigns",
+    "errorTitle": "Error",
+    "errorStateTitle": "Could not load this campaign",
+    "errorStateDescription": "Check your connection and try again.",
+    "notFoundTitle": "Campaign not found",
+    "notFoundDescription": "This campaign may have been removed.",
+    "actions": {
+      "startCampaign": "Start Campaign",
+      "pause": "Pause",
+      "resume": "Resume",
+      "deleteAriaLabel": "Remove campaign",
+      "startNow": "Start now",
+      "retryFailed": "Retry Failed"
+    },
+    "progressCard": {
+      "title": "Progress",
+      "sentOfTotal": "{sent} / {total} sent",
+      "pending": "{pending} pending",
+      "failed": "{failed} failed",
+      "percentComplete": "{pct}% complete",
+      "lastPhone": "Last: {phone}",
+      "nextMessageIn": "Next message in {countdown}",
+      "sending": "Sending...",
+      "allSent": "All sent!",
+      "intervalNote": "Sending with {min}–{max} min intervals (anti-ban)",
+      "eta": "{eta} remaining"
+    },
+    "detailsCard": {
+      "title": "Campaign Details",
+      "recipients": "Recipients",
+      "sentBy": "Sent By",
+      "whatsappNumber": "WhatsApp Number",
+      "interval": "Interval",
+      "messageParts": "Message Parts",
+      "failures": "Failures",
+      "lastError": "Last Error"
+    },
+    "previewCard": {
+      "title": "Preview",
+      "nameLabel": "Name:",
+      "sampleContact": "Previewing with {name} from the selected list.",
+      "selectListHint": "Select a list to preview with a real contact."
+    },
+    "messageCard": {
+      "title": "Message & Versions",
+      "partLabel": "Part {number}",
+      "originalLabel": "Original:",
+      "variationsLabel": "Variations ({count}):",
+      "singleVariation": "Single variation (original text)."
+    },
+    "logCard": {
+      "title": "Send History",
+      "searchPlaceholder": "Search recipient...",
+      "filters": {
+        "all": "All",
+        "sent": "Sent",
+        "pending": "Pending",
+        "failed": "Failed"
+      },
+      "noResults": "No recipients found",
+      "noResultsForSearch": " for \"{search}\"",
+      "noLogYet": "No sends recorded yet",
+      "table": {
+        "recipient": "Recipient",
+        "phone": "Phone",
+        "status": "Status",
+        "sentAt": "Sent At",
+        "error": "Error",
+        "actions": "Actions"
+      },
+      "pagination": {
+        "showing": "Showing {start}-{end} of {total}",
+        "previous": "Previous",
+        "next": "Next",
+        "pageOf": "{page} / {totalPages}"
+      },
+      "retry": "Try again",
+      "retrySuccess": "Message queued to retry.",
+      "retryError": "Could not queue this message to retry.",
+      "errorNotOnWhatsApp": "Number not registered on WhatsApp"
+    },
+    "deleteDialog": {
+      "title": "Remove Campaign",
+      "description": "Are you sure you want to remove this campaign? All associated messages will be removed. This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Remove"
+    },
+    "countdown": {
+      "now": "Now",
+      "minutesSeconds": "{m}m {s}s",
+      "seconds": "{s}s"
+    },
+    "createdAt": "Created on {date}",
+    "rulesCard": {
+      "title": "Sending rules",
+      "description": "Adjust the send pace, timezone, and allowed sending window. Changes apply to messages that have not been sent yet.",
+      "startAtLabel": "Start date and time",
+      "timezoneLabel": "Timezone",
+      "minIntervalLabel": "Minimum delay (seconds)",
+      "maxIntervalLabel": "Maximum delay (seconds)",
+      "windowStartLabel": "Send window start",
+      "windowEndLabel": "Send window end",
+      "save": "Save rules",
+      "saved": "Sending rules saved.",
+      "saveError": "Could not save sending rules.",
+      "invalidInterval": "Minimum delay must be lower than maximum delay.",
+      "invalidWindow": "Set both window start and end, or leave both empty.",
+      "timezonePlaceholder": "Search by city or timezone, e.g. São Paulo or UTC-03:00"
+    }
+  },
+  "newCampaign": {
+    "pageTitle": "New Campaign",
+    "pageDescription": "Create your WhatsApp campaign",
+    "settingsCard": {
+      "title": "Settings",
+      "campaignNameLabel": "Campaign Name",
+      "campaignNamePlaceholder": "January Campaign",
+      "whatsappAccountLabel": "WhatsApp Account",
+      "whatsappPlaceholder": "Choose a WhatsApp",
+      "whatsappDisconnected": "(disconnected)",
+      "noWhatsappAvailable": "No WhatsApp available",
+      "whatsappDisconnectedWarning": "This WhatsApp is disconnected. Choose another one.",
+      "noConnectionsError": "You need to add a WhatsApp before creating a campaign.",
+      "recipientsLabel": "Recipients",
+      "recipientsPlaceholder": "Select a list",
+      "recipientItemFormat": "{name} ({count} contacts)",
+      "minIntervalLabel": "Minimum time between sends (seconds)",
+      "maxIntervalLabel": "Maximum time between sends (seconds)",
+      "intervalHelp": "How long between one message and another. This helps avoid blocks."
+    },
+    "previewCard": {
+      "title": "Message Preview",
+      "nameLabel": "Name:",
+      "sampleContact": "Previewing with {name} from the selected list.",
+      "selectListHint": "Select a list to preview with a real contact."
+    },
+    "messageCard": {
+      "title": "Message",
+      "createVariations": "Create alternative versions",
+      "variationsOptionalHelp": "Optional: generate alternative versions to vary sends, or send the original message to everyone.",
+      "editorTab": "Editor",
+      "variationsTab": "Variations ({count})",
+      "noVariations": "No variations generated. Try again.",
+      "partLabel": "Part {number}",
+      "originalLabel": "Original:",
+      "variationsLabel": "Variations:",
+      "noBlockVariations": "No variations for this block.",
+      "noBlocksFound": "No text blocks found."
+    },
+    "cancel": "Cancel",
+    "create": "Create Campaign",
+    "validation": {
+      "campaignNameRequired": "Campaign name is required",
+      "whatsappRequired": "Choose a WhatsApp account",
+      "listRequired": "Select a contact list",
+      "messageRequired": "Enter a message",
+      "intervalInvalid": "Minimum interval must be lower than maximum interval",
+      "scheduleRequired": "Choose the scheduled start date and time",
+      "sendWindowInvalid": "Set both send window start and end, or leave both empty"
+    },
+    "toasts": {
+      "messageFirst": "Enter a message first",
+      "variationsError": "Could not create alternative versions.",
+      "variationsCreated": "Versions created successfully!",
+      "requiredFields": "Fill in all required fields",
+      "campaignCreateError": "Could not create the campaign.",
+      "campaignCreated": "Campaign created successfully!",
+      "campaignSaved": "Campaign saved successfully!",
+      "campaignSaveError": "Could not save the campaign.",
+      "draftOnly": "Only draft campaigns can be edited."
+    },
+    "scheduleCard": {
+      "title": "Schedule and sending window",
+      "description": "Choose when this campaign can start and which hours it may send messages.",
+      "modeLabel": "Start mode",
+      "sendNow": "Send manually",
+      "schedule": "Schedule start",
+      "startAtLabel": "Start date and time",
+      "timezoneLabel": "Timezone",
+      "windowStartLabel": "Send window start",
+      "windowEndLabel": "Send window end",
+      "windowHelp": "Optional. If set, messages are sent only inside this window in the campaign timezone.",
+      "timezonePlaceholder": "Search by city or timezone, e.g. São Paulo or UTC-03:00"
+    },
+    "editPageTitle": "Edit Campaign",
+    "editPageDescription": "Update your draft campaign before sending.",
+    "save": "Save Campaign"
+  },
+  "contacts": {
+    "pageTitle": "Lists",
+    "pageDescription": "Manage your contact lists",
+    "searchPlaceholder": "Search lists...",
+    "searchAriaLabel": "Search lists",
+    "newList": "New List",
+    "emptyWithSearchTitle": "No lists found",
+    "emptyWithSearchDescription": "Try adjusting your search.",
+    "emptyTitle": "No lists",
+    "emptyDescription": "Create a list or import a CSV to get started.",
+    "table": {
+      "name": "Name",
+      "contacts": "Contacts",
+      "description": "Description",
+      "actions": "Actions",
+      "createdAt": "Created"
+    },
+    "edit": "Edit",
+    "deleteAriaLabel": "Remove list",
+    "createDialog": {
+      "title": "New Contact List",
+      "description": "Create a list and import contacts via CSV if you want",
+      "nameLabel": "Name",
+      "namePlaceholder": "January Leads",
+      "descriptionLabel": "Description (optional)",
+      "descriptionPlaceholder": "Hot leads from January",
+      "importLabel": "Import CSV (optional)",
+      "dropzoneIdle": "Drag a CSV or click to select",
+      "dropzoneDragging": "Drop the file here",
+      "dropzoneFileSelected": "Click to change file",
+      "cancel": "Cancel",
+      "createAndImport": "Create & Import",
+      "createList": "Create List"
+    },
+    "uploadDialog": {
+      "title": "Import Contacts",
+      "description": "Drag a CSV file or click to select"
+    },
+    "deleteDialog": {
+      "title": "Remove List",
+      "description": "Are you sure you want to remove this list? All contacts will be removed and campaigns using this list may stop working. This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Remove"
+    },
+    "csvProcessing": {
+      "analyzing": "Analyzing file...",
+      "saving": "Saving {count} contacts..."
+    },
+    "errors": {
+      "noValidContacts": "No valid contacts found in the file",
+      "csvProcessError": "Error processing CSV file",
+      "csvSaveError": "Error saving contacts",
+      "onlyCsvAllowed": "Only CSV files are allowed",
+      "createListFailed": "Could not create this list",
+      "createListError": "Could not create the list",
+      "deleteListFailed": "Could not remove this list",
+      "importError": "Error importing",
+      "sessionExpired": "Your session is no longer valid. Please sign in again before importing contacts."
+    },
+    "createSuccess": {
+      "default": "List created successfully!",
+      "withImport": "List created and contacts imported!"
+    },
+    "deleteSuccess": {
+      "default": "List removed successfully!"
+    },
+    "importSuccess": {
+      "default": "{count} contacts imported!"
+    },
+    "importDialog": {
+      "title": "Import Contacts",
+      "description": "Drag a CSV file or click to select",
+      "cancel": "Cancel",
+      "import": "Import"
+    }
+  },
+  "contactDetail": {
+    "backToLists": "Back to lists",
+    "back": "Back",
+    "notFoundTitle": "List not found",
+    "notFoundDescription": "This list does not exist or has been removed.",
+    "contactCount": "{count, plural, one {# contact} other {# contacts}}",
+    "createdAt": "Created on {date}",
+    "editList": "Edit",
+    "removeList": "Remove",
+    "searchPlaceholder": "Search contacts...",
+    "searchAriaLabel": "Search contacts",
+    "importCsv": "Import CSV",
+    "addContact": "Add",
+    "table": {
+      "name": "Name",
+      "firstName": "First Name",
+      "phone": "Phone",
+      "actions": "Actions"
+    },
+    "emptyWithSearchTitle": "No contacts found",
+    "emptyWithSearchDescription": "Try adjusting your search.",
+    "emptyTitle": "No contacts",
+    "emptyDescription": "Add contacts manually or import a CSV.",
+    "pagination": {
+      "showing": "Showing {start}-{end} of {total} contacts",
+      "pageOf": "Page {page} of {totalPages}"
+    },
+    "addDialog": {
+      "title": "Add Contact",
+      "description": "Add a contact manually to the list",
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "John Smith",
+      "firstNameLabel": "First Name (optional)",
+      "firstNamePlaceholder": "John",
+      "phoneLabel": "Phone",
+      "phonePlaceholder": "14155552671",
+      "phoneHelp": "Use full format with country code, e.g.: 14155552671",
+      "cancel": "Cancel",
+      "add": "Add"
+    },
+    "editDialog": {
+      "title": "Edit Contact",
+      "description": "Update contact details",
+      "fullNameLabel": "Full Name",
+      "firstNameLabel": "First Name",
+      "phoneLabel": "Phone",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "deleteContactDialog": {
+      "title": "Remove Contact",
+      "description": "Are you sure you want to remove this contact? This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Remove"
+    },
+    "importDialog": {
+      "title": "Import Contacts",
+      "description": "Drag a CSV file or click to select",
+      "dropzoneIdle": "Drag a CSV or click to select",
+      "dropzoneDragging": "Drop the file here",
+      "dropzoneFileSelected": "Click to change file",
+      "cancel": "Cancel",
+      "import": "Import"
+    },
+    "editListDialog": {
+      "title": "Edit List",
+      "description": "Update list details",
+      "nameLabel": "Name",
+      "descriptionLabel": "Description",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "deleteListDialog": {
+      "title": "Remove List",
+      "description": "Are you sure you want to remove the list \"{name}\"? All contacts will be removed and active campaigns may stop.",
+      "cancel": "Cancel",
+      "confirm": "Remove"
+    },
+    "csvProcessing": {
+      "analyzing": "Analyzing file...",
+      "saving": "Saving {count} contacts..."
+    },
+    "errors": {
+      "noValidContacts": "No valid contacts found in the file",
+      "csvProcessError": "Error processing CSV file",
+      "csvSaveError": "Error saving contacts",
+      "importError": "Error importing"
+    },
+    "importSuccess": {
+      "default": "{count} contacts imported!"
+    },
+    "toast": {
+      "contactAdded": "Contact added!",
+      "addContactError": "Error adding contact",
+      "contactUpdated": "Contact updated!",
+      "updateContactError": "Error updating contact",
+      "contactRemoved": "Contact removed",
+      "removeContactError": "Error removing contact",
+      "contactsImported": "{count} contacts imported!",
+      "importError": "Error importing",
+      "listUpdated": "List updated successfully!",
+      "updateListError": "Could not update this list",
+      "listRemoved": "List removed",
+      "removeListError": "Error removing list"
+    },
+    "editContactAriaLabel": "Edit contact {name}",
+    "deleteContactAriaLabel": "Remove contact {name}",
+    "importDialogAriaLabel": "Dropzone for CSV file import"
+  },
+  "connections": {
+    "pageTitle": "Connected WhatsApp",
+    "pageDescription": "Manage your connected WhatsApp numbers",
+    "connectedDescription": "{count, plural, one {# WhatsApp account connected} other {# WhatsApp accounts connected}}",
+    "noConnectionsDescription": "Connect a WhatsApp to start sending messages",
+    "connectButton": "Connect WhatsApp",
+    "createDialog": {
+      "title": "Add WhatsApp",
+      "description": "Give it a name to identify this WhatsApp",
+      "nameLabel": "WhatsApp Name",
+      "namePlaceholder": "E.g.: Personal WhatsApp, Business WhatsApp...",
+      "cancel": "Cancel",
+      "create": "Create"
+    },
+    "emptyState": {
+      "title": "No WhatsApp connected",
+      "description": "Add a sender number.",
+      "action": "Connect WhatsApp"
+    },
+    "table": {
+      "account": "Account",
+      "phone": "Phone",
+      "status": "Status",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "card": {
+      "numberNotIdentified": "Number not identified",
+      "disconnected": "Disconnected",
+      "createdAt": "Created on {date}",
+      "connected": "Connected",
+      "connect": "Connect"
+    },
+    "ariaLabels": {
+      "rename": "Rename connection",
+      "remove": "Remove connection"
+    },
+    "qrDialog": {
+      "title": "Connect WhatsApp",
+      "waiting": "Waiting for QR Code...",
+      "scanQr": "Scan the QR Code with your WhatsApp",
+      "starting": "Starting session...",
+      "authenticating": "Authenticating...",
+      "timeout": "Time expired. Close and try again.",
+      "scanBeforeExpire": "Scan before it expires",
+      "qrExpired": "QR expired, generating new one...",
+      "countdownSeconds": "{seconds}s",
+      "howToConnect": "How to connect",
+      "step1": "Open WhatsApp on your phone",
+      "step2": "Tap Menu (⋮) → Linked Devices",
+      "step3": "Tap Link a Device",
+      "step4": "Point the camera at the QR Code above",
+      "expiredMessage": "QR expired. Waiting for new code..."
+    },
+    "editDialog": {
+      "title": "Rename WhatsApp",
+      "description": "Change the name to identify this WhatsApp",
+      "nameLabel": "WhatsApp Name",
+      "namePlaceholder": "My WhatsApp",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "deleteDialog": {
+      "title": "Remove WhatsApp",
+      "description": "Are you sure you want to remove this WhatsApp? This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Remove"
+    },
+    "toasts": {
+      "created": "WhatsApp added!",
+      "createError": "Could not add this WhatsApp. Try another name.",
+      "renamed": "WhatsApp renamed!",
+      "saveError": "Could not save changes.",
+      "deleted": "WhatsApp removed",
+      "deleteError": "Could not remove this WhatsApp.",
+      "removeError": "Error removing",
+      "connected": "WhatsApp connected!",
+      "connectError": "Error connecting",
+      "staleWarning": "{count} WhatsApp(s) disconnected after server restart. Click \"Connect\" to restore.",
+      "reconnectNeeded": "WhatsApp \"{name}\" needs to be reconnected. Go to Settings and scan the QR code."
+    }
+  },
+  "quickStart": {
+    "pageTitle": "Quick Start",
+    "pageDescription": "Follow the steps below to start sending messages via WhatsApp.",
+    "stepsCompleted": "{done} / {total} steps completed",
+    "goToCampaigns": "Go to Campaigns",
+    "steps": {
+      "connectWhatsapp": {
+        "title": "Connect WhatsApp",
+        "description": "Add the number that will send campaigns.",
+        "action": "Connect",
+        "doneAction": "Connected"
+      },
+      "createList": {
+        "title": "Create contact list",
+        "description": "Import contacts or add them manually.",
+        "action": "Create list",
+        "doneAction": "List created"
+      },
+      "sendCampaign": {
+        "title": "Send first campaign",
+        "description": "Choose a list, write a message, and send.",
+        "action": "New campaign",
+        "doneAction": "Campaign created"
+      },
+      "openAiKey": {
+        "title": "Add OpenAI key",
+        "description": "Enable optional message variations.",
+        "action": "Add key",
+        "doneAction": "Key added"
+      }
+    },
+    "hint": "You can access each step at any time from the top menu."
+  },
+  "profile": {
+    "pageTitle": "Profile",
+    "backAriaLabel": "Back to campaigns",
+    "personalInfo": {
+      "title": "Personal Information",
+      "subtitle": "Update your name and email"
+    },
+    "security": {
+      "title": "Security",
+      "subtitle": "Change your password",
+      "helpText": "Use a strong password with at least 6 characters.",
+      "save": "Update password"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "you@email.com",
+      "helpText": "This email is used to sign in."
+    },
+    "fullName": {
+      "label": "Full Name",
+      "placeholder": "Your name"
+    },
+    "currentPassword": {
+      "label": "Current password",
+      "placeholder": "Enter your current password"
+    },
+    "newPassword": {
+      "label": "New password",
+      "placeholder": "At least 6 characters"
+    },
+    "confirmPassword": {
+      "label": "Confirm password",
+      "placeholder": "Repeat the new password"
+    },
+    "unsavedChanges": "You still have unsaved changes",
+    "noChanges": "All good, no changes",
+    "save": "Save",
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email",
+      "fullNameRequired": "Name is required",
+      "currentPasswordRequired": "Current password is required",
+      "newPasswordRequired": "New password is required",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "passwordsDoNotMatch": "Passwords do not match"
+    },
+    "toasts": {
+      "nothingToSave": "No changes to save",
+      "profileUpdateError": "Error updating profile",
+      "profileUpdated": "Profile updated!",
+      "passwordUpdated": "Password updated!",
+      "emailTaken": "This email is already in use",
+      "currentPasswordInvalid": "Current password is incorrect",
+      "connectionError": "Connection error"
+    }
+  },
+  "auth": {
+    "brand": "OpenZap",
+    "tagline": "WhatsApp campaigns at scale",
+    "loginTitle": "Login",
+    "registerTitle": "Create Account",
+    "setupTitle": "Set up OpenZap",
+    "loginDescription": "Log in to your account to continue",
+    "registerDescription": "Fill in the details to create your account",
+    "setupDescription": "Create the first admin account for this self-hosted installation",
+    "setupNotice": "This setup screen only appears while no admin exists. After that, new users are added from Settings.",
+    "managedAccess": "Team access is managed by an admin in Settings.",
+    "fullName": {
+      "label": "Full Name",
+      "placeholder": "Your name"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "••••••••"
+    },
+    "submitLogin": "Login",
+    "submitRegister": "Create Account",
+    "noAccount": "Team access is managed by an admin in Settings.",
+    "hasAccount": "Already have an account?",
+    "createAccountLink": "",
+    "loginLink": "Log in",
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email",
+      "passwordRequired": "Password is required",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "fullNameRequired": "Name is required"
+    },
+    "toasts": {
+      "genericError": "Something went wrong",
+      "accountCreated": "Account created successfully. Sign in to continue.",
+      "connectionError": "Connection error. Please try again.",
+      "registrationClosed": "Registration is closed. Ask an admin to add team members from Settings.",
+      "setupLoadError": "Could not check setup status."
+    }
+  },
+  "forms": {
+    "campaignName": {
+      "label": "Campaign Name",
+      "placeholder": "January Campaign"
+    },
+    "whatsappAccount": {
+      "label": "WhatsApp Account",
+      "placeholder": "Choose a WhatsApp"
+    },
+    "recipients": {
+      "label": "Recipients",
+      "placeholder": "Select a list"
+    },
+    "minInterval": {
+      "label": "Minimum time between sends (seconds)"
+    },
+    "maxInterval": {
+      "label": "Maximum time between sends (seconds)"
+    },
+    "message": {
+      "label": "Message"
+    },
+    "listName": {
+      "label": "Name",
+      "placeholder": "January Leads"
+    },
+    "listDescription": {
+      "label": "Description (optional)",
+      "placeholder": "Hot leads from January"
+    },
+    "contactFullName": {
+      "label": "Full Name",
+      "placeholder": "John Smith"
+    },
+    "contactFirstName": {
+      "label": "First Name (optional)",
+      "placeholder": "John"
+    },
+    "contactPhone": {
+      "label": "Phone",
+      "placeholder": "14155552671"
+    },
+    "connectionName": {
+      "label": "WhatsApp Name",
+      "placeholder": "E.g.: Personal WhatsApp, Business WhatsApp..."
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "••••••••"
+    },
+    "fullName": {
+      "label": "Full Name",
+      "placeholder": "Your name"
+    }
+  },
+  "validation": {
+    "campaignNameRequired": "Campaign name is required",
+    "whatsappRequired": "Choose a WhatsApp account",
+    "listRequired": "Select a recipient list",
+    "messageRequired": "Enter a message",
+    "intervalInvalid": "Minimum time must be less than maximum",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "nameRequired": "Name is required",
+    "fillRequiredFields": "Please fill all required fields"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Remove",
+    "create": "Create",
+    "add": "Add",
+    "edit": "Edit",
+    "back": "Back",
+    "search": "Search",
+    "previous": "Previous",
+    "next": "Next",
+    "loading": "Loading...",
+    "retry": "Try again"
+  },
+  "toasts": {
+    "campaignCreated": "Campaign created successfully!",
+    "campaignDeleted": "Campaign removed successfully!",
+    "campaignDeleteError": "Could not remove this campaign.",
+    "campaignDeletedShort": "Campaign removed",
+    "campaignDeletedActiveError": "Could not remove this campaign. It may be active.",
+    "campaignStarted": "Campaign started successfully!",
+    "campaignStartError": "Could not start the campaign.",
+    "campaignStartErrorConnection": "Could not start the campaign. Check if WhatsApp is connected.",
+    "campaignPaused": "Campaign paused successfully!",
+    "campaignPauseError": "Could not pause the campaign.",
+    "campaignResumed": "Campaign resumed successfully!",
+    "campaignResumeError": "Could not resume the campaign.",
+    "messageRequiredFirst": "Enter a message first",
+    "variationsCreated": "Versions created successfully!",
+    "variationsError": "Could not create alternative versions.",
+    "variationsSaveError": "Could not save the messages.",
+    "listCreated": "List created successfully!",
+    "listCreatedWithImport": "List created and contacts imported!",
+    "listCreateError": "Could not create the list",
+    "listCreatedShort": "List created",
+    "listDeleted": "List removed successfully!",
+    "listDeleteError": "Could not remove this list. Check if active campaigns are using it.",
+    "listDeleteGenericError": "Could not remove this list",
+    "contactsImported": "{count} contacts imported!",
+    "importError": "Error importing",
+    "contactAdded": "Contact added!",
+    "contactAddError": "Error adding contact",
+    "contactUpdated": "Contact updated!",
+    "contactUpdateError": "Error updating contact",
+    "contactDeleted": "Contact removed",
+    "contactDeleteError": "Error removing contact",
+    "listUpdated": "List updated successfully!",
+    "listUpdateError": "Could not update this list",
+    "whatsappAdded": "WhatsApp added!",
+    "whatsappAddError": "Could not add this WhatsApp. Try another name.",
+    "whatsappRenamed": "WhatsApp renamed!",
+    "whatsappRenameError": "Could not save changes.",
+    "whatsappRemoved": "WhatsApp removed",
+    "whatsappRemoveError": "Error removing",
+    "whatsappConnected": "WhatsApp connected!",
+    "whatsappConnectError": "Error connecting",
+    "whatsappDisconnectedRestart": "{count} WhatsApp(s) disconnected after server restart. Click \"Connect\" to restore.",
+    "profileUpdated": "Profile updated!",
+    "noChangesToSave": "No changes to save",
+    "accountCreated": "Account created successfully! Log in to continue.",
+    "retryQueued": "{count} messages re-queued"
+  },
+  "errorState": {
+    "defaultTitle": "Error loading data",
+    "defaultDescription": "Could not load data. Try again.",
+    "retry": "Try again"
+  },
+  "settings": {
+    "pageTitle": "Settings",
+    "pageDescription": "Manage optional features for your installation.",
+    "openAiCard": {
+      "title": "OpenAI for variations",
+      "description": "The key stays on the server and is used only when you request variations.",
+      "optionalVariations": "Variations are optional. Without a configured key, campaigns send exactly the original message.",
+      "statusLabel": "Status:",
+      "configuredStatus": "configured ({source})",
+      "notConfiguredStatus": "not configured",
+      "environmentSource": "environment",
+      "savedSource": "encrypted saved key",
+      "apiKeyLabel": "OpenAI API key",
+      "apiKeyPlaceholderConfigured": "Current key is hidden",
+      "apiKeyPlaceholderEmpty": "sk-...",
+      "modelLabel": "Model",
+      "modelHelp": "The default model balances cost and quality for short messages.",
+      "removeDialog": {
+        "title": "Remove OpenAI Key",
+        "description": "The saved API key will be permanently deleted. You can add a new one at any time.",
+        "cancel": "Cancel",
+        "confirm": "Remove Key"
+      }
+    },
+    "actions": {
+      "removeSavedKey": "Remove saved key",
+      "save": "Save"
+    },
+    "toasts": {
+      "loadError": "Could not load settings.",
+      "saveError": "Could not save settings.",
+      "invalidApiKey": "The OpenAI key must start with sk-.",
+      "saved": "OpenAI settings saved.",
+      "connectionError": "Connection error while saving settings.",
+      "usingEnvironmentKey": "Using the key configured in the environment.",
+      "removed": "Key removed.",
+      "removeError": "Could not remove the key.",
+      "teamLoadError": "Could not load team members.",
+      "teamInvalidInput": "Enter an email and a password with at least 6 characters.",
+      "teamSaveError": "Could not add team member.",
+      "teamMemberAdded": "Team member added.",
+      "teamRemoveError": "Could not remove team member.",
+      "teamMemberRemoved": "Team member removed."
+    },
+    "whatsappCard": {
+      "title": "WhatsApp connection",
+      "description": "Manage sender numbers."
+    },
+    "teamCard": {
+      "title": "Team members",
+      "description": "Add people who can access this OpenZap installation.",
+      "addMember": "Add member",
+      "adminOnly": "Only admins can add or remove team members.",
+      "you": "(you)",
+      "active": "Active",
+      "removeAriaLabel": "Remove {email}",
+      "table": {
+        "member": "Member",
+        "role": "Role",
+        "status": "Status",
+        "added": "Added",
+        "actions": "Actions"
+      },
+      "roles": {
+        "admin": "Admin",
+        "member": "Member"
+      },
+      "dialog": {
+        "title": "Add team member",
+        "description": "Create a local account for someone who should access this installation.",
+        "nameLabel": "Full name",
+        "namePlaceholder": "Ana Paula",
+        "emailLabel": "Email",
+        "emailPlaceholder": "ana@company.com",
+        "roleLabel": "Role",
+        "passwordLabel": "Initial password",
+        "passwordPlaceholder": "At least 6 characters",
+        "passwordHelp": "Share this password securely. The member can change their profile details after signing in.",
+        "cancel": "Cancel",
+        "create": "Create member"
+      },
+      "removeDialog": {
+        "title": "Remove team member?",
+        "description": "This will remove {name} ({email}) from this OpenZap installation. They will no longer be able to sign in.",
+        "fallbackDescription": "This member will no longer be able to access this OpenZap installation.",
+        "cancel": "Cancel",
+        "confirm": "Remove member",
+        "errors": {
+          "selfRemove": "You cannot remove your own account.",
+          "lastAdmin": "Add another admin before removing this one.",
+          "memberHasData": "This member owns lists, campaigns, or WhatsApp connections. Reassign or remove that data before deleting the account.",
+          "notFound": "This team member no longer exists.",
+          "sessionInvalid": "Your session is no longer valid. Please sign in again."
+        }
+      }
+    }
+  },
+  "messageEditor": {
+    "placeholder": "Write your message...",
+    "bold": "Bold",
+    "italic": "Italic",
+    "bulletList": "Bulleted list",
+    "orderedList": "Numbered list",
+    "variables": "Variables:",
+    "insertVariable": "Insert variable",
+    "noVariables": "No variables"
+  },
+  "developers": {
+    "pageTitle": "Developers",
+    "pageDescription": "Manage API keys and explore the REST API reference",
+    "tabs": {
+      "apiKeys": "API Keys",
+      "reference": "Reference"
+    },
+    "apiKeys": {
+      "title": "API Keys",
+      "description": "Keys authenticate requests to the OpenZap REST API",
+      "createButton": "Create API Key",
+      "empty": "No API keys yet. Create one to start integrating.",
+      "emptyTitle": "No API keys yet",
+      "emptyHint": "Create a key to start integrating with OpenZap."
+    },
+    "table": {
+      "name": "Name",
+      "role": "Role",
+      "prefix": "Prefix",
+      "lastUsed": "Last Used",
+      "created": "Created",
+      "status": "Status",
+      "actions": "Actions",
+      "never": "Never"
+    },
+    "roles": {
+      "admin": "Admin",
+      "operator": "Operator"
+    },
+    "status": {
+      "active": "Active",
+      "revoked": "Revoked"
+    },
+    "actions": {
+      "revoke": "Revoke",
+      "deleteAriaLabel": "Delete API key",
+      "revealAriaLabel": "View API key"
+    },
+    "createDialog": {
+      "title": "Create API Key",
+      "description": "Give this key a name and choose its access level.",
+      "nameLabel": "Key Name",
+      "namePlaceholder": "My Integration",
+      "roleLabel": "Role",
+      "roleOperator": "Operator (send messages)",
+      "roleAdmin": "Admin (full access)",
+      "roleOperatorHelp": "Can send messages and manage sessions. Cannot manage users or API keys.",
+      "roleAdminHelp": "Full access to all API endpoints, including user and key management.",
+      "apiKeyLabel": "Your new API key",
+      "saveWarning": "Save this key now",
+      "saveWarningDetail": "It will not be shown again. Store it somewhere safe.",
+      "done": "Done",
+      "cancel": "Cancel",
+      "create": "Create Key"
+    },
+    "deleteDialog": {
+      "title": "Delete API Key",
+      "description": "This key will be permanently deleted and any integrations using it will stop working. This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete Key",
+      "typeInstruction": "Type {word} to confirm:",
+      "typeWord": "DELETE"
+    },
+    "toasts": {
+      "loadError": "Could not load API keys.",
+      "nameRequired": "Key name is required.",
+      "createError": "Could not create the API key.",
+      "revoked": "API key revoked.",
+      "revokeError": "Could not revoke this key.",
+      "deleted": "API key deleted.",
+      "deleteError": "Could not delete this key."
+    },
+    "reference": {
+      "baseUrlTitle": "API Base URL",
+      "baseUrlDescription": "All endpoints are relative to this base URL",
+      "baseUrlNotConfigured": "Set NEXT_PUBLIC_API_URL in your environment to show the API base URL here. Example: http://your-server:2785/api",
+      "authTitle": "Authentication",
+      "authDescription": "Include your API key in every request using one of these headers",
+      "authHeader": "Request headers",
+      "quickStartTitle": "Quick Start",
+      "quickStartDescription": "Common API calls using curl",
+      "example1Title": "List sessions",
+      "example2Title": "Send a text message",
+      "example3Title": "List webhooks",
+      "swaggerTitle": "Full API Reference",
+      "swaggerDescription": "Browse and try all endpoints interactively",
+      "openSwagger": "Open API Reference",
+      "openDirectDocs": "Open direct docs",
+      "swaggerNote": "The interactive reference loads the OpenAPI spec from your running API server."
+    },
+    "revokeDialog": {
+      "title": "Revoke API Key",
+      "description": "Revoking this key will immediately block all requests using it. This action cannot be undone.",
+      "typeInstruction": "Type {word} to confirm:",
+      "typeWord": "REVOKE",
+      "cancel": "Cancel",
+      "confirm": "Revoke Key"
+    },
+    "apiRefCard": {
+      "title": "API Reference",
+      "subtitle": "REST API documentation",
+      "description": "Integrate OpenZap in your application. Send messages, manage WhatsApp sessions, configure webhooks, and automate campaigns via HTTP.",
+      "cta": "View Documentation"
+    },
+    "revealDialog": {
+      "title": "View API Key",
+      "description": "Enter your password to reveal the full key.",
+      "passwordPlaceholder": "Your password",
+      "wrongPassword": "Incorrect password.",
+      "notStored": "This key was created before the reveal feature. Delete and recreate it to enable this.",
+      "error": "Could not reveal the key. Try again.",
+      "saveWarning": "Copy this key now — it won't be shown again.",
+      "done": "Done",
+      "cancel": "Cancel",
+      "confirm": "Reveal Key"
+    }
+  }
+}

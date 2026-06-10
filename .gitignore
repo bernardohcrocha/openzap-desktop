@@ -1,0 +1,8 @@
+node_modules/
+packages/web/node_modules/
+packages/engine/node_modules/
+packages/web/.next/
+packages/engine/dist/
+.env.local
+*.db
+*.db-journal

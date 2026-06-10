@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>OpenZap — symbol (primary)</title>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="#95F08F"></rect>
+  <rect x="12" y="12" width="40" height="8" fill="#072A1B"></rect>
+  <rect x="12" y="44" width="40" height="8" fill="#072A1B"></rect>
+  <polygon points="44,20 52,20 38,30 46,30 20,44 12,44 26,34 18,34" fill="#072A1B"></polygon>
+</svg>

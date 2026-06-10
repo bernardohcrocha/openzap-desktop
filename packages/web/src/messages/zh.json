@@ -1,0 +1,1077 @@
+{
+  "metadata": {
+    "title": "OpenZap",
+    "description": "大规模创建和管理 WhatsApp 活动"
+  },
+  "contactMapping": {
+    "title": "确认 {count} 个联系人的映射",
+    "analyzing": "正在检测文件列...",
+    "phone": "电话",
+    "name": "全名",
+    "firstName": "名字",
+    "notMapped": "不映射",
+    "customVariables": "活动中可用的其他变量：",
+    "confirm": "确认列",
+    "confirmed": "列已确认",
+    "confirmBeforeImport": "导入前请确认文件列。",
+    "phoneRequired": "请选择电话列。",
+    "analysisError": "无法分析列。",
+    "confirmError": "无法确认导入。",
+    "reviewHelp": "导入前请检查每一列表示的内容。",
+    "sourceColumn": "文件列",
+    "exampleValue": "记录示例",
+    "mapAs": "映射为",
+    "customVariable": "自定义变量",
+    "ignoreColumn": "忽略此列",
+    "phoneMapped": "电话已识别于：<header>{header}</header>",
+    "firstNameDerived": "名字将从以下列生成：<header>{header}</header>",
+    "variablesCount": "活动中将可使用 {count} 个附加变量。",
+    "duplicateVariable": "每个自定义变量必须有唯一名称。",
+    "stepDescription": "第 2 步，共 2 步：检查检测到的列和示例。",
+    "back": "返回",
+    "continue": "继续"
+  },
+  "statusBadge": {
+    "active": "进行中",
+    "paused": "已暂停",
+    "draft": "草稿",
+    "completed": "已完成",
+    "cancelled": "已取消",
+    "connected": "已连接",
+    "disconnected": "已断开",
+    "expired": "已过期",
+    "sent": "已发送",
+    "sending": "发送中",
+    "pending": "待发送",
+    "failed": "失败",
+    "success": "成功",
+    "error": "错误",
+    "warning": "警告",
+    "info": "信息",
+    "online": "在线",
+    "offline": "离线",
+    "loading": "加载中",
+    "neutral": "中性",
+    "scheduled": "已计划"
+  },
+  "navbar": {
+    "brand": "OpenZap",
+    "campaigns": "活动",
+    "lists": "列表",
+    "connections": "WhatsApp",
+    "quickStart": "快速入门",
+    "apiStatusChecking": "API",
+    "connectedNumbers": "已连接号码",
+    "online": "在线",
+    "disconnected": "已断开",
+    "profile": "个人资料",
+    "settings": "设置",
+    "logout": "退出登录",
+    "updateAvailable": "有可用更新",
+    "updateVersion": "{version} 可用",
+    "updateNow": "立即更新",
+    "updating": "更新中...",
+    "updateSuccess": "更新成功",
+    "updateError": "更新失败，请重试。",
+    "developers": "API Keys"
+  },
+  "campaigns": {
+    "pageTitle": "活动",
+    "pageDescription": "管理和追踪您的 WhatsApp 活动",
+    "newCampaign": "新建活动",
+    "searchPlaceholder": "搜索活动...",
+    "searchAriaLabel": "搜索活动",
+    "status": {
+      "all": "全部",
+      "active": "进行中",
+      "completed": "已完成",
+      "scheduled": "已计划"
+    },
+    "table": {
+      "name": "名称",
+      "status": "状态",
+      "recipients": "收件人",
+      "sentBy": "发送者",
+      "progress": "进度",
+      "interval": "间隔",
+      "createdAt": "创建时间",
+      "actions": "操作"
+    },
+    "progress": {
+      "sentOfTotal": "{sent}/{total}",
+      "failedSuffix": "({failed} 失败)"
+    },
+    "emptyWithSearchTitle": "未找到活动",
+    "emptyWithSearchDescription": "请调整筛选条件或搜索内容。",
+    "emptyTitle": "暂无活动",
+    "emptyDescription": "创建您的第一个活动以开始发送消息。",
+    "emptyAction": "创建活动",
+    "actions": {
+      "start": "开始",
+      "pause": "暂停",
+      "resume": "继续",
+      "deleteAriaLabel": "删除活动",
+      "startNow": "立即开始",
+      "edit": "编辑",
+      "retryFailed": "重试失败"
+    },
+    "deleteDialog": {
+      "title": "删除活动",
+      "description": "确定要删除此活动吗？所有关联消息都将被删除。此操作无法撤销。",
+      "cancel": "取消",
+      "confirm": "删除"
+    }
+  },
+  "campaignDetail": {
+    "backAriaLabel": "返回活动列表",
+    "errorTitle": "错误",
+    "errorStateTitle": "无法加载此活动",
+    "errorStateDescription": "请检查网络连接后重试。",
+    "notFoundTitle": "活动不存在",
+    "notFoundDescription": "此活动可能已被删除。",
+    "actions": {
+      "startCampaign": "开始活动",
+      "pause": "暂停",
+      "resume": "继续",
+      "deleteAriaLabel": "删除活动",
+      "startNow": "Start now",
+      "retryFailed": "重试失败"
+    },
+    "progressCard": {
+      "title": "进度",
+      "sentOfTotal": "{sent} / {total} 已发送",
+      "pending": "{pending} 待处理",
+      "failed": "{failed} 失败",
+      "percentComplete": "{pct}% 完成",
+      "lastPhone": "最近：{phone}",
+      "nextMessageIn": "下一条消息将在 {countdown} 后发送",
+      "sending": "发送中...",
+      "allSent": "全部发送完成！",
+      "intervalNote": "以 {min}–{max} 分钟间隔发送（防封号）",
+      "eta": "剩余 {eta}"
+    },
+    "detailsCard": {
+      "title": "活动详情",
+      "recipients": "收件人",
+      "sentBy": "发送者",
+      "whatsappNumber": "WhatsApp 号码",
+      "interval": "间隔",
+      "messageParts": "消息部分",
+      "failures": "失败数",
+      "lastError": "最近错误"
+    },
+    "previewCard": {
+      "title": "预览",
+      "nameLabel": "名称：",
+      "sampleContact": "正在使用所选列表中的 {name} 预览。",
+      "selectListHint": "选择列表后可用真实联系人预览。"
+    },
+    "messageCard": {
+      "title": "消息与版本",
+      "partLabel": "部分 {number}",
+      "originalLabel": "原文：",
+      "variationsLabel": "变体 ({count})：",
+      "singleVariation": "单一变体（原文）。"
+    },
+    "logCard": {
+      "title": "发送记录",
+      "searchPlaceholder": "搜索收件人...",
+      "filters": {
+        "all": "全部",
+        "sent": "已发送",
+        "pending": "待处理",
+        "failed": "失败"
+      },
+      "noResults": "未找到收件人",
+      "noResultsForSearch": "搜索 \"{search}\"",
+      "noLogYet": "暂无发送记录",
+      "table": {
+        "recipient": "收件人",
+        "phone": "电话",
+        "status": "状态",
+        "sentAt": "发送时间",
+        "error": "错误",
+        "actions": "操作"
+      },
+      "pagination": {
+        "showing": "显示 {start}-{end} / {total}",
+        "previous": "上一页",
+        "next": "下一页",
+        "pageOf": "{page} / {totalPages}"
+      },
+      "retry": "重试",
+      "retrySuccess": "消息已重新加入队列。",
+      "retryError": "无法将此消息重新加入队列。",
+      "errorNotOnWhatsApp": "号码未在 WhatsApp 注册"
+    },
+    "deleteDialog": {
+      "title": "删除活动",
+      "description": "确定要删除此活动吗？所有关联消息都将被删除。此操作无法撤销。",
+      "cancel": "取消",
+      "confirm": "删除"
+    },
+    "countdown": {
+      "now": "立即",
+      "minutesSeconds": "{m}分 {s}秒",
+      "seconds": "{s}秒"
+    },
+    "createdAt": "创建于 {date}",
+    "rulesCard": {
+      "title": "发送规则",
+      "description": "调整发送节奏、时区和允许发送的时间窗口。更改会应用于尚未发送的消息。",
+      "startAtLabel": "开始日期和时间",
+      "timezoneLabel": "时区",
+      "minIntervalLabel": "最小延迟（秒）",
+      "maxIntervalLabel": "最大延迟（秒）",
+      "windowStartLabel": "发送窗口开始",
+      "windowEndLabel": "发送窗口结束",
+      "save": "保存规则",
+      "saved": "发送规则已保存。",
+      "saveError": "无法保存发送规则。",
+      "invalidInterval": "最小延迟必须小于最大延迟。",
+      "invalidWindow": "请同时设置窗口开始和结束，或都留空。",
+      "timezonePlaceholder": "按城市或时区搜索，例如 São Paulo 或 UTC-03:00"
+    }
+  },
+  "newCampaign": {
+    "pageTitle": "新建活动",
+    "pageDescription": "创建您的 WhatsApp 活动",
+    "settingsCard": {
+      "title": "设置",
+      "campaignNameLabel": "活动名称",
+      "campaignNamePlaceholder": "一月活动",
+      "whatsappAccountLabel": "WhatsApp 账号",
+      "whatsappPlaceholder": "选择 WhatsApp",
+      "whatsappDisconnected": "（已断开）",
+      "noWhatsappAvailable": "没有可用的 WhatsApp",
+      "whatsappDisconnectedWarning": "此 WhatsApp 已断开。请选择另一个。",
+      "noConnectionsError": "创建活动前需要先添加 WhatsApp。",
+      "recipientsLabel": "收件人",
+      "recipientsPlaceholder": "选择列表",
+      "recipientItemFormat": "{name}（{count} 位联系人）",
+      "minIntervalLabel": "发送间隔最短时间（秒）",
+      "maxIntervalLabel": "发送间隔最长时间（秒）",
+      "intervalHelp": "两条消息之间的间隔时间。有助于避免被封禁。"
+    },
+    "previewCard": {
+      "title": "消息预览",
+      "nameLabel": "名称：",
+      "sampleContact": "正在使用所选列表中的 {name} 预览。",
+      "selectListHint": "选择列表后可用真实联系人预览。"
+    },
+    "messageCard": {
+      "title": "消息",
+      "createVariations": "创建替代版本",
+      "variationsOptionalHelp": "可选：生成不同版本，或向所有人发送原始消息。",
+      "editorTab": "编辑器",
+      "variationsTab": "变体 ({count})",
+      "noVariations": "未生成变体。请重试。",
+      "partLabel": "部分 {number}",
+      "originalLabel": "原文：",
+      "variationsLabel": "变体：",
+      "noBlockVariations": "此块无变体。",
+      "noBlocksFound": "未找到文本块。"
+    },
+    "cancel": "取消",
+    "create": "创建活动",
+    "validation": {
+      "campaignNameRequired": "活动名称为必填项",
+      "whatsappRequired": "选择一个 WhatsApp 账号",
+      "listRequired": "选择联系人列表",
+      "messageRequired": "输入消息",
+      "intervalInvalid": "最小间隔必须小于最大间隔",
+      "scheduleRequired": "请选择计划开始日期和时间",
+      "sendWindowInvalid": "请同时设置发送窗口开始和结束，或都留空"
+    },
+    "toasts": {
+      "messageFirst": "请先输入消息",
+      "variationsError": "无法创建替代版本。",
+      "variationsCreated": "版本创建成功。",
+      "requiredFields": "请填写所有必填字段",
+      "campaignCreateError": "无法创建活动。",
+      "campaignCreated": "活动创建成功。",
+      "campaignSaved": "活动已成功保存！",
+      "campaignSaveError": "无法保存活动。",
+      "draftOnly": "只能编辑草稿活动。"
+    },
+    "scheduleCard": {
+      "title": "计划和发送窗口",
+      "description": "选择活动何时开始，以及可以在哪些时段发送消息。",
+      "modeLabel": "开始模式",
+      "sendNow": "手动发送",
+      "schedule": "计划开始",
+      "startAtLabel": "开始日期和时间",
+      "timezoneLabel": "时区",
+      "windowStartLabel": "发送窗口开始",
+      "windowEndLabel": "发送窗口结束",
+      "windowHelp": "可选。设置后，消息只会在活动时区的该时间窗口内发送。",
+      "timezonePlaceholder": "按城市或时区搜索，例如 São Paulo 或 UTC-03:00"
+    },
+    "editPageTitle": "编辑营销活动",
+    "editPageDescription": "在发送前更新您的草稿活动。",
+    "save": "保存活动"
+  },
+  "contacts": {
+    "pageTitle": "列表",
+    "pageDescription": "管理您的联系人列表",
+    "searchPlaceholder": "搜索列表...",
+    "searchAriaLabel": "搜索列表",
+    "newList": "新建列表",
+    "emptyWithSearchTitle": "未找到列表",
+    "emptyWithSearchDescription": "请调整搜索内容。",
+    "emptyTitle": "暂无列表",
+    "emptyDescription": "创建列表或导入 CSV 以开始使用。",
+    "table": {
+      "name": "名称",
+      "contacts": "联系人",
+      "description": "描述",
+      "actions": "操作",
+      "createdAt": "创建时间"
+    },
+    "edit": "编辑",
+    "deleteAriaLabel": "删除列表",
+    "createDialog": {
+      "title": "新建联系人列表",
+      "description": "创建列表，可根据需要导入 CSV 联系人",
+      "nameLabel": "名称",
+      "namePlaceholder": "一月潜在客户",
+      "descriptionLabel": "描述（可选）",
+      "descriptionPlaceholder": "一月优质潜在客户",
+      "importLabel": "导入 CSV（可选）",
+      "dropzoneIdle": "拖拽 CSV 文件或点击选择",
+      "dropzoneDragging": "将文件拖放到此处",
+      "dropzoneFileSelected": "点击更换文件",
+      "cancel": "取消",
+      "createAndImport": "创建并导入",
+      "createList": "创建列表"
+    },
+    "uploadDialog": {
+      "title": "导入联系人",
+      "description": "拖拽 CSV 文件或点击选择"
+    },
+    "deleteDialog": {
+      "title": "删除列表",
+      "description": "确定要删除此列表吗？所有联系人都将被删除，使用此列表的活动可能会停止运行。此操作无法撤销。",
+      "cancel": "取消",
+      "confirm": "删除"
+    },
+    "csvProcessing": {
+      "analyzing": "正在分析文件...",
+      "saving": "正在保存 {count} 位联系人..."
+    },
+    "errors": {
+      "noValidContacts": "文件中未找到有效联系人",
+      "csvProcessError": "处理 CSV 文件时出错",
+      "csvSaveError": "保存联系人时出错",
+      "onlyCsvAllowed": "仅允许 CSV 文件",
+      "createListFailed": "无法创建此列表",
+      "createListError": "无法创建列表",
+      "deleteListFailed": "无法删除此列表",
+      "importError": "导入时出错",
+      "sessionExpired": "你的会话已失效。请重新登录后再导入联系人。"
+    },
+    "createSuccess": {
+      "default": "列表创建成功！",
+      "withImport": "列表已创建，联系人已导入！"
+    },
+    "deleteSuccess": {
+      "default": "列表删除成功！"
+    },
+    "importSuccess": {
+      "default": "已导入 {count} 位联系人！"
+    },
+    "importDialog": {
+      "title": "导入联系人",
+      "description": "拖拽 CSV 文件或点击选择",
+      "cancel": "取消",
+      "import": "导入"
+    }
+  },
+  "contactDetail": {
+    "backToLists": "返回列表",
+    "back": "返回",
+    "notFoundTitle": "列表不存在",
+    "notFoundDescription": "此列表不存在或已被删除。",
+    "contactCount": "{count} 位联系人",
+    "createdAt": "创建于 {date}",
+    "editList": "编辑",
+    "removeList": "删除",
+    "searchPlaceholder": "搜索联系人...",
+    "searchAriaLabel": "搜索联系人",
+    "importCsv": "导入 CSV",
+    "addContact": "添加",
+    "table": {
+      "name": "名称",
+      "firstName": "名字",
+      "phone": "电话",
+      "actions": "操作"
+    },
+    "emptyWithSearchTitle": "未找到联系人",
+    "emptyWithSearchDescription": "请调整搜索内容。",
+    "emptyTitle": "暂无联系人",
+    "emptyDescription": "手动添加联系人或导入 CSV。",
+    "pagination": {
+      "showing": "显示 {start}-{end} / {total} 位联系人",
+      "pageOf": "第 {page} 页 / 共 {totalPages} 页"
+    },
+    "addDialog": {
+      "title": "添加联系人",
+      "description": "手动添加联系人到列表",
+      "fullNameLabel": "全名",
+      "fullNamePlaceholder": "John Smith",
+      "firstNameLabel": "名字（可选）",
+      "firstNamePlaceholder": "John",
+      "phoneLabel": "电话",
+      "phonePlaceholder": "14155552671",
+      "phoneHelp": "使用完整格式，包含国家代码，例如：14155552671",
+      "cancel": "取消",
+      "add": "添加"
+    },
+    "editDialog": {
+      "title": "编辑联系人",
+      "description": "更新联系人信息",
+      "fullNameLabel": "全名",
+      "firstNameLabel": "名字",
+      "phoneLabel": "电话",
+      "cancel": "取消",
+      "save": "保存"
+    },
+    "deleteContactDialog": {
+      "title": "删除联系人",
+      "description": "确定要删除此联系人吗？此操作无法撤销。",
+      "cancel": "取消",
+      "confirm": "删除"
+    },
+    "importDialog": {
+      "title": "导入联系人",
+      "description": "拖拽 CSV 文件或点击选择",
+      "dropzoneIdle": "拖拽 CSV 文件或点击选择",
+      "dropzoneDragging": "将文件拖放到此处",
+      "dropzoneFileSelected": "点击更换文件",
+      "cancel": "取消",
+      "import": "导入"
+    },
+    "editListDialog": {
+      "title": "编辑列表",
+      "description": "更新列表详情",
+      "nameLabel": "名称",
+      "descriptionLabel": "描述",
+      "cancel": "取消",
+      "save": "保存"
+    },
+    "deleteListDialog": {
+      "title": "删除列表",
+      "description": "确定要删除 \"{name}\" 列表吗？所有联系人都将被删除，进行中的活动可能会停止。",
+      "cancel": "取消",
+      "confirm": "删除"
+    },
+    "csvProcessing": {
+      "analyzing": "正在分析文件...",
+      "saving": "正在保存 {count} 位联系人..."
+    },
+    "errors": {
+      "noValidContacts": "文件中未找到有效联系人",
+      "csvProcessError": "处理 CSV 文件时出错",
+      "csvSaveError": "保存联系人时出错",
+      "importError": "导入时出错"
+    },
+    "importSuccess": {
+      "default": "已导入 {count} 位联系人！"
+    },
+    "toast": {
+      "contactAdded": "联系人已添加！",
+      "addContactError": "添加联系人时出错",
+      "contactUpdated": "联系人已更新！",
+      "updateContactError": "更新联系人时出错",
+      "contactRemoved": "联系人已删除",
+      "removeContactError": "删除联系人时出错",
+      "contactsImported": "已导入 {count} 位联系人！",
+      "importError": "导入时出错",
+      "listUpdated": "列表更新成功！",
+      "updateListError": "无法更新此列表",
+      "listRemoved": "列表已删除",
+      "removeListError": "删除列表时出错"
+    },
+    "editContactAriaLabel": "编辑联系人 {name}",
+    "deleteContactAriaLabel": "删除联系人 {name}",
+    "importDialogAriaLabel": "CSV 文件导入拖放区"
+  },
+  "connections": {
+    "pageTitle": "已连接的 WhatsApp",
+    "pageDescription": "管理已连接的 WhatsApp 号码",
+    "connectedDescription": "已连接 {count} 个 WhatsApp 账号",
+    "noConnectionsDescription": "连接 WhatsApp 以开始发送消息",
+    "connectButton": "连接 WhatsApp",
+    "createDialog": {
+      "title": "添加 WhatsApp",
+      "description": "为其命名以便识别此 WhatsApp",
+      "nameLabel": "WhatsApp 名称",
+      "namePlaceholder": "例如：个人 WhatsApp、商业 WhatsApp...",
+      "cancel": "取消",
+      "create": "创建"
+    },
+    "emptyState": {
+      "title": "未连接 WhatsApp",
+      "description": "添加发送号码。",
+      "action": "连接 WhatsApp"
+    },
+    "table": {
+      "account": "账号",
+      "phone": "电话",
+      "status": "状态",
+      "created": "创建时间",
+      "actions": "操作"
+    },
+    "card": {
+      "numberNotIdentified": "号码未识别",
+      "disconnected": "已断开",
+      "createdAt": "创建于 {date}",
+      "connected": "已连接",
+      "connect": "连接"
+    },
+    "ariaLabels": {
+      "rename": "重命名连接",
+      "remove": "删除连接"
+    },
+    "qrDialog": {
+      "title": "连接 WhatsApp",
+      "waiting": "正在等待二维码...",
+      "scanQr": "使用您的 WhatsApp 扫描二维码",
+      "starting": "正在启动会话...",
+      "authenticating": "正在验证...",
+      "timeout": "时间已过期。请关闭后重试。",
+      "scanBeforeExpire": "在过期前扫描",
+      "qrExpired": "二维码已过期，正在生成新的...",
+      "countdownSeconds": "{seconds}秒",
+      "howToConnect": "如何连接",
+      "step1": "在手机上打开 WhatsApp",
+      "step2": "点击菜单（⋮）→ 已关联设备",
+      "step3": "点击关联设备",
+      "step4": "将摄像头对准上方的二维码",
+      "expiredMessage": "二维码已过期。正在等待新代码..."
+    },
+    "editDialog": {
+      "title": "重命名 WhatsApp",
+      "description": "更改名称以识别此 WhatsApp",
+      "nameLabel": "WhatsApp 名称",
+      "namePlaceholder": "我的 WhatsApp",
+      "cancel": "取消",
+      "save": "保存"
+    },
+    "deleteDialog": {
+      "title": "删除 WhatsApp",
+      "description": "确定要删除此 WhatsApp 吗？此操作无法撤销。",
+      "cancel": "取消",
+      "confirm": "删除"
+    },
+    "toasts": {
+      "created": "WhatsApp 已添加！",
+      "createError": "无法添加此 WhatsApp。请尝试其他名称。",
+      "renamed": "WhatsApp 已重命名！",
+      "saveError": "无法保存更改。",
+      "deleted": "WhatsApp 已删除",
+      "deleteError": "无法删除此 WhatsApp。",
+      "removeError": "删除时出错",
+      "connected": "WhatsApp 已连接！",
+      "connectError": "连接时出错",
+      "staleWarning": "服务器重启后 {count} 个 WhatsApp(s) 已断开连接。点击\"连接\"以恢复。",
+      "reconnectNeeded": "WhatsApp \"{name}\" 需要重新连接。请前往设置并扫描二维码。"
+    }
+  },
+  "quickStart": {
+    "pageTitle": "快速入门",
+    "pageDescription": "按照以下步骤开始通过 WhatsApp 发送消息。",
+    "stepsCompleted": "已完成 {done} / {total} 个步骤",
+    "goToCampaigns": "前往活动",
+    "steps": {
+      "connectWhatsapp": {
+        "title": "连接 WhatsApp",
+        "description": "添加用于发送活动的号码。",
+        "action": "连接",
+        "doneAction": "已连接"
+      },
+      "createList": {
+        "title": "创建联系人列表",
+        "description": "导入联系人或手动添加。",
+        "action": "创建列表",
+        "doneAction": "列表已创建"
+      },
+      "sendCampaign": {
+        "title": "发送首个活动",
+        "description": "选择列表，撰写并发送。",
+        "action": "新建活动",
+        "doneAction": "活动已创建"
+      },
+      "openAiKey": {
+        "title": "添加 OpenAI 密钥",
+        "description": "启用可选消息变体。",
+        "action": "添加密钥",
+        "doneAction": "密钥已添加"
+      }
+    },
+    "hint": "您可以随时从顶部菜单访问每个步骤。"
+  },
+  "profile": {
+    "pageTitle": "个人资料",
+    "backAriaLabel": "返回营销活动",
+    "personalInfo": {
+      "title": "个人信息",
+      "subtitle": "更新姓名和邮箱"
+    },
+    "security": {
+      "title": "安全",
+      "subtitle": "更改密码",
+      "helpText": "请使用至少 6 个字符的强密码。",
+      "save": "更新密码"
+    },
+    "email": {
+      "label": "邮箱",
+      "placeholder": "you@email.com",
+      "helpText": "此邮箱用于登录。"
+    },
+    "fullName": {
+      "label": "全名",
+      "placeholder": "你的名字"
+    },
+    "currentPassword": {
+      "label": "当前密码",
+      "placeholder": "输入当前密码"
+    },
+    "newPassword": {
+      "label": "新密码",
+      "placeholder": "至少 6 个字符"
+    },
+    "confirmPassword": {
+      "label": "确认密码",
+      "placeholder": "再次输入新密码"
+    },
+    "unsavedChanges": "你还有未保存的更改",
+    "noChanges": "一切正常，没有更改",
+    "save": "保存",
+    "validation": {
+      "emailRequired": "邮箱为必填项",
+      "emailInvalid": "请输入有效邮箱",
+      "fullNameRequired": "姓名为必填项",
+      "currentPasswordRequired": "当前密码为必填项",
+      "newPasswordRequired": "新密码为必填项",
+      "passwordMinLength": "密码至少需要 6 个字符",
+      "passwordsDoNotMatch": "两次输入的密码不一致"
+    },
+    "toasts": {
+      "nothingToSave": "没有要保存的更改",
+      "profileUpdateError": "更新个人资料出错",
+      "profileUpdated": "个人资料已更新！",
+      "passwordUpdated": "密码已更新！",
+      "emailTaken": "此邮箱已被使用",
+      "currentPasswordInvalid": "当前密码不正确",
+      "connectionError": "连接错误"
+    }
+  },
+  "auth": {
+    "brand": "OpenZap",
+    "tagline": "大规模 WhatsApp 活动",
+    "loginTitle": "登录",
+    "registerTitle": "创建账户",
+    "setupTitle": "设置 OpenZap",
+    "loginDescription": "登录您的账户以继续",
+    "registerDescription": "填写详细信息以创建您的账户",
+    "setupDescription": "为此自托管安装创建第一个管理员账户",
+    "setupNotice": "只有在还没有管理员时才会显示此设置页面。之后，新用户会从设置中添加。",
+    "managedAccess": "团队访问权限由管理员在设置中管理。",
+    "fullName": {
+      "label": "全名",
+      "placeholder": "您的姓名"
+    },
+    "email": {
+      "label": "邮箱",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "密码",
+      "placeholder": "••••••••"
+    },
+    "submitLogin": "登录",
+    "submitRegister": "创建账户",
+    "noAccount": "团队访问权限由管理员在设置中管理。",
+    "hasAccount": "已有账户？",
+    "createAccountLink": "",
+    "loginLink": "登录",
+    "validation": {
+      "emailRequired": "邮箱为必填项",
+      "emailInvalid": "请输入有效的邮箱",
+      "passwordRequired": "密码为必填项",
+      "passwordMinLength": "密码至少需要 6 个字符",
+      "fullNameRequired": "姓名为必填项"
+    },
+    "toasts": {
+      "genericError": "出现错误",
+      "accountCreated": "账号创建成功。请登录继续。",
+      "connectionError": "连接错误。请重试。",
+      "registrationClosed": "注册已关闭。请让管理员从设置中添加团队成员。",
+      "setupLoadError": "无法检查设置状态。"
+    }
+  },
+  "forms": {
+    "campaignName": {
+      "label": "活动名称",
+      "placeholder": "一月活动"
+    },
+    "whatsappAccount": {
+      "label": "WhatsApp 账号",
+      "placeholder": "选择 WhatsApp"
+    },
+    "recipients": {
+      "label": "收件人",
+      "placeholder": "选择列表"
+    },
+    "minInterval": {
+      "label": "发送间隔最短时间（秒）"
+    },
+    "maxInterval": {
+      "label": "发送间隔最长时间（秒）"
+    },
+    "message": {
+      "label": "消息"
+    },
+    "listName": {
+      "label": "名称",
+      "placeholder": "一月潜在客户"
+    },
+    "listDescription": {
+      "label": "描述（可选）",
+      "placeholder": "一月优质潜在客户"
+    },
+    "contactFullName": {
+      "label": "全名",
+      "placeholder": "John Smith"
+    },
+    "contactFirstName": {
+      "label": "名字（可选）",
+      "placeholder": "John"
+    },
+    "contactPhone": {
+      "label": "电话",
+      "placeholder": "14155552671"
+    },
+    "connectionName": {
+      "label": "WhatsApp 名称",
+      "placeholder": "例如：个人 WhatsApp、商业 WhatsApp..."
+    },
+    "email": {
+      "label": "邮箱",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "密码",
+      "placeholder": "••••••••"
+    },
+    "fullName": {
+      "label": "全名",
+      "placeholder": "您的姓名"
+    }
+  },
+  "validation": {
+    "campaignNameRequired": "活动名称必填",
+    "whatsappRequired": "请选择一个 WhatsApp 账号",
+    "listRequired": "请选择收件人列表",
+    "messageRequired": "请输入消息",
+    "intervalInvalid": "最短时间必须小于最长时间",
+    "emailRequired": "邮箱必填",
+    "emailInvalid": "邮箱格式无效",
+    "passwordRequired": "密码必填",
+    "passwordMinLength": "密码至少 6 个字符",
+    "nameRequired": "姓名必填",
+    "fillRequiredFields": "请填写所有必填字段"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "create": "创建",
+    "add": "添加",
+    "edit": "编辑",
+    "back": "返回",
+    "search": "搜索",
+    "previous": "上一页",
+    "next": "下一页",
+    "loading": "加载中...",
+    "retry": "重试"
+  },
+  "toasts": {
+    "campaignCreated": "活动创建成功！",
+    "campaignDeleted": "活动删除成功！",
+    "campaignDeleteError": "无法删除此活动。",
+    "campaignDeletedShort": "活动已删除",
+    "campaignDeletedActiveError": "无法删除此活动。它可能仍在进行中。",
+    "campaignStarted": "活动启动成功！",
+    "campaignStartError": "无法启动活动。",
+    "campaignStartErrorConnection": "无法启动活动。请检查 WhatsApp 是否已连接。",
+    "campaignPaused": "活动暂停成功！",
+    "campaignPauseError": "无法暂停活动。",
+    "campaignResumed": "活动恢复成功！",
+    "campaignResumeError": "无法恢复活动。",
+    "messageRequiredFirst": "请先输入消息",
+    "variationsCreated": "版本创建成功！",
+    "variationsError": "无法创建替代版本。",
+    "variationsSaveError": "无法保存消息。",
+    "listCreated": "列表创建成功！",
+    "listCreatedWithImport": "列表已创建，联系人已导入！",
+    "listCreateError": "无法创建列表",
+    "listCreatedShort": "列表已创建",
+    "listDeleted": "列表删除成功！",
+    "listDeleteError": "无法删除此列表。请检查是否有进行中的活动正在使用它。",
+    "listDeleteGenericError": "无法删除此列表",
+    "contactsImported": "已导入 {count} 位联系人！",
+    "importError": "导入时出错",
+    "contactAdded": "联系人已添加！",
+    "contactAddError": "添加联系人时出错",
+    "contactUpdated": "联系人已更新！",
+    "contactUpdateError": "更新联系人时出错",
+    "contactDeleted": "联系人已删除",
+    "contactDeleteError": "删除联系人时出错",
+    "listUpdated": "列表更新成功！",
+    "listUpdateError": "无法更新此列表",
+    "whatsappAdded": "WhatsApp 已添加！",
+    "whatsappAddError": "无法添加此 WhatsApp。请尝试其他名称。",
+    "whatsappRenamed": "WhatsApp 已重命名！",
+    "whatsappRenameError": "无法保存更改。",
+    "whatsappRemoved": "WhatsApp 已删除",
+    "whatsappRemoveError": "删除时出错",
+    "whatsappConnected": "WhatsApp 已连接！",
+    "whatsappConnectError": "连接时出错",
+    "whatsappDisconnectedRestart": "服务器重启后 {count} 个 WhatsApp(s) 已断开连接。点击\"连接\"以恢复。",
+    "profileUpdated": "个人资料已更新！",
+    "noChangesToSave": "没有可保存的更改",
+    "accountCreated": "账户创建成功！请登录以继续。",
+    "retryQueued": "{count} 条消息已重新加入队列"
+  },
+  "errorState": {
+    "defaultTitle": "加载数据时出错",
+    "defaultDescription": "无法加载数据。请重试。",
+    "retry": "重试"
+  },
+  "settings": {
+    "pageTitle": "设置",
+    "pageDescription": "管理此安装的可选功能。",
+    "openAiCard": {
+      "title": "用于变体的 OpenAI",
+      "description": "密钥保存在服务器上，仅在您请求生成变体时使用。",
+      "optionalVariations": "变体是可选的。未配置密钥时，活动会发送完全相同的原始消息。",
+      "statusLabel": "状态：",
+      "configuredStatus": "已配置（{source}）",
+      "notConfiguredStatus": "未配置",
+      "environmentSource": "环境变量",
+      "savedSource": "已加密保存",
+      "apiKeyLabel": "OpenAI API Key",
+      "apiKeyPlaceholderConfigured": "当前密钥已隐藏",
+      "apiKeyPlaceholderEmpty": "sk-...",
+      "modelLabel": "模型",
+      "modelHelp": "默认模型在短消息的成本和质量之间取得平衡。",
+      "removeDialog": {
+        "title": "删除 OpenAI 密钥",
+        "description": "保存的 API 密钥将被永久删除。",
+        "cancel": "取消",
+        "confirm": "删除密钥"
+      }
+    },
+    "actions": {
+      "removeSavedKey": "移除已保存的密钥",
+      "save": "保存"
+    },
+    "toasts": {
+      "loadError": "无法加载设置。",
+      "saveError": "无法保存设置。",
+      "invalidApiKey": "OpenAI 密钥必须以 sk- 开头。",
+      "saved": "OpenAI 设置已保存。",
+      "connectionError": "保存设置时发生连接错误。",
+      "usingEnvironmentKey": "正在使用环境中配置的密钥。",
+      "removed": "密钥已移除。",
+      "removeError": "无法移除密钥。",
+      "teamLoadError": "无法加载团队成员。",
+      "teamInvalidInput": "请输入邮箱和至少 6 个字符的密码。",
+      "teamSaveError": "无法添加团队成员。",
+      "teamMemberAdded": "已添加团队成员。",
+      "teamRemoveError": "无法移除团队成员。",
+      "teamMemberRemoved": "已移除团队成员。"
+    },
+    "whatsappCard": {
+      "title": "WhatsApp 连接",
+      "description": "管理发送号码。"
+    },
+    "teamCard": {
+      "title": "团队成员",
+      "description": "添加可以访问此 OpenZap 安装的人员。",
+      "addMember": "添加成员",
+      "adminOnly": "只有管理员可以添加或移除团队成员。",
+      "you": "（你）",
+      "active": "活跃",
+      "removeAriaLabel": "移除 {email}",
+      "table": {
+        "member": "成员",
+        "role": "角色",
+        "status": "状态",
+        "added": "添加时间",
+        "actions": "操作"
+      },
+      "roles": {
+        "admin": "管理员",
+        "member": "成员"
+      },
+      "dialog": {
+        "title": "添加团队成员",
+        "description": "为需要访问此安装的人员创建本地账号。",
+        "nameLabel": "全名",
+        "namePlaceholder": "Ana Paula",
+        "emailLabel": "邮箱",
+        "emailPlaceholder": "ana@company.com",
+        "roleLabel": "角色",
+        "passwordLabel": "初始密码",
+        "passwordPlaceholder": "至少 6 个字符",
+        "passwordHelp": "请安全地分享此密码。成员登录后可以修改个人资料。",
+        "cancel": "取消",
+        "create": "创建成员"
+      },
+      "removeDialog": {
+        "title": "移除团队成员？",
+        "description": "这会将 {name}（{email}）从此 OpenZap 安装中移除。该成员将无法再登录。",
+        "fallbackDescription": "该成员将无法再访问此 OpenZap 安装。",
+        "cancel": "取消",
+        "confirm": "移除成员",
+        "errors": {
+          "selfRemove": "你不能移除自己的账号。",
+          "lastAdmin": "请先添加另一位管理员，再移除此成员。",
+          "memberHasData": "此成员拥有列表、活动或 WhatsApp 连接。请先重新分配或删除这些数据，再删除账号。",
+          "notFound": "此团队成员已不存在。",
+          "sessionInvalid": "你的会话已失效。请重新登录。"
+        }
+      }
+    }
+  },
+  "messageEditor": {
+    "placeholder": "编写你的消息...",
+    "bold": "加粗",
+    "italic": "斜体",
+    "bulletList": "项目符号列表",
+    "orderedList": "编号列表",
+    "variables": "变量：",
+    "insertVariable": "插入变量",
+    "noVariables": "无变量"
+  },
+  "developers": {
+    "pageTitle": "开发者",
+    "pageDescription": "管理 API 密钥并探索 REST API 参考文档",
+    "tabs": {
+      "apiKeys": "API 密钥",
+      "reference": "参考文档"
+    },
+    "apiKeys": {
+      "title": "API 密钥",
+      "description": "密钥用于验证对 OpenZap REST API 的请求",
+      "createButton": "创建 API 密钥",
+      "empty": "暂无 API 密钥。创建一个以开始集成。",
+      "emptyTitle": "暂无 API 密钥",
+      "emptyHint": "创建密钥以开始与 OpenZap 集成。"
+    },
+    "table": {
+      "name": "名称",
+      "role": "角色",
+      "prefix": "前缀",
+      "lastUsed": "最后使用",
+      "created": "创建时间",
+      "status": "状态",
+      "actions": "操作",
+      "never": "从未"
+    },
+    "roles": {
+      "admin": "管理员",
+      "operator": "操作员"
+    },
+    "status": {
+      "active": "有效",
+      "revoked": "已撤销"
+    },
+    "actions": {
+      "revoke": "撤销",
+      "deleteAriaLabel": "删除 API 密钥",
+      "revealAriaLabel": "查看 API 密钥"
+    },
+    "createDialog": {
+      "title": "创建 API 密钥",
+      "description": "为此密钥命名并选择访问级别。",
+      "nameLabel": "密钥名称",
+      "namePlaceholder": "我的集成",
+      "roleLabel": "角色",
+      "roleOperator": "操作员（发送消息）",
+      "roleAdmin": "管理员（完全访问）",
+      "roleOperatorHelp": "可以发送消息和管理会话。无法管理用户或 API 密钥。",
+      "roleAdminHelp": "对所有端点的完全访问权限，包括用户和密钥管理。",
+      "apiKeyLabel": "您的新 API 密钥",
+      "saveWarning": "请立即保存此密钥",
+      "saveWarningDetail": "它不会再次显示。请妥善保存。",
+      "done": "完成",
+      "cancel": "取消",
+      "create": "创建密钥"
+    },
+    "deleteDialog": {
+      "title": "删除 API 密钥",
+      "description": "此密钥将被永久删除，使用它的集成将停止工作。此操作无法撤销。",
+      "cancel": "取消",
+      "confirm": "删除密钥",
+      "typeInstruction": "输入 {word} 以确认：",
+      "typeWord": "删除"
+    },
+    "toasts": {
+      "loadError": "无法加载 API 密钥。",
+      "nameRequired": "密钥名称为必填项。",
+      "createError": "无法创建 API 密钥。",
+      "revoked": "API 密钥已撤销。",
+      "revokeError": "无法撤销此密钥。",
+      "deleted": "API 密钥已删除。",
+      "deleteError": "无法删除此密钥。"
+    },
+    "reference": {
+      "baseUrlTitle": "API 基础 URL",
+      "baseUrlDescription": "所有端点都相对于此基础 URL",
+      "baseUrlNotConfigured": "在您的环境中设置 NEXT_PUBLIC_API_URL 以在此处显示 API 基础 URL。示例：http://your-server:2785/api",
+      "authTitle": "认证",
+      "authDescription": "使用以下其中一个请求头将 API 密钥包含在每个请求中",
+      "authHeader": "请求头",
+      "quickStartTitle": "快速开始",
+      "quickStartDescription": "使用 curl 进行常见 API 调用",
+      "example1Title": "列出会话",
+      "example2Title": "发送文本消息",
+      "example3Title": "列出 Webhook",
+      "swaggerTitle": "完整 API 参考",
+      "swaggerDescription": "以交互方式浏览并测试所有端点",
+      "openSwagger": "打开 API 参考",
+      "openDirectDocs": "直接打开文档",
+      "swaggerNote": "交互式参考文档从正在运行的 API 服务器加载 OpenAPI 规范。"
+    },
+    "revokeDialog": {
+      "title": "撤销 API 密钥",
+      "description": "撤销此密钥将立即阻止使用它的所有请求。此操作无法撤销。",
+      "typeInstruction": "输入 {word} 以确认：",
+      "typeWord": "撤销",
+      "cancel": "取消",
+      "confirm": "撤销密钥"
+    },
+    "apiRefCard": {
+      "title": "API 参考",
+      "subtitle": "REST API 文档",
+      "description": "将 OpenZap 集成到您的应用程序中。通过 HTTP 发送消息并配置 Webhook。",
+      "cta": "查看文档"
+    },
+    "revealDialog": {
+      "title": "查看 API 密钥",
+      "description": "输入您的密码以显示完整密钥。",
+      "passwordPlaceholder": "您的密码",
+      "wrongPassword": "密码不正确。",
+      "notStored": "此密钥在查看功能推出前创建，请删除并重新创建以启用此功能。",
+      "error": "无法显示密钥。",
+      "saveWarning": "请立即复制此密钥 — 它不会再次显示。",
+      "done": "完成",
+      "cancel": "取消",
+      "confirm": "显示密钥"
+    }
+  }
+}

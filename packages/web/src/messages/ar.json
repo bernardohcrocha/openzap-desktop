@@ -1,0 +1,1077 @@
+{
+  "metadata": {
+    "title": "OpenZap",
+    "description": "إنشاء وإدارة حملات WhatsApp على نطاق واسع"
+  },
+  "contactMapping": {
+    "title": "تأكيد تعيين {count} جهة اتصال",
+    "analyzing": "جارٍ اكتشاف أعمدة الملف...",
+    "phone": "الهاتف",
+    "name": "الاسم الكامل",
+    "firstName": "الاسم الأول",
+    "notMapped": "عدم التعيين",
+    "customVariables": "متغيرات إضافية متاحة في الحملات:",
+    "confirm": "تأكيد الأعمدة",
+    "confirmed": "تم تأكيد الأعمدة",
+    "confirmBeforeImport": "أكد أعمدة الملف قبل الاستيراد.",
+    "phoneRequired": "اختر عمود الهاتف.",
+    "analysisError": "تعذر تحليل الأعمدة.",
+    "confirmError": "تعذر تأكيد الاستيراد.",
+    "reviewHelp": "راجع ما يمثله كل عمود قبل الاستيراد.",
+    "sourceColumn": "عمود الملف",
+    "exampleValue": "مثال للسجل",
+    "mapAs": "تعيين كـ",
+    "customVariable": "متغير مخصص",
+    "ignoreColumn": "تجاهل العمود",
+    "phoneMapped": "تم تحديد الهاتف في: <header>{header}</header>",
+    "firstNameDerived": "سيتم اشتقاق الاسم الأول من: <header>{header}</header>",
+    "variablesCount": "ستتوفر {count} متغيرات إضافية في الحملات.",
+    "duplicateVariable": "يجب أن يكون لكل متغير مخصص اسم فريد.",
+    "stepDescription": "الخطوة 2 من 2: راجع الأعمدة والأمثلة المكتشفة.",
+    "back": "رجوع",
+    "continue": "متابعة"
+  },
+  "statusBadge": {
+    "active": "نشطة",
+    "paused": "متوقفة مؤقتًا",
+    "draft": "مسودة",
+    "completed": "مكتملة",
+    "cancelled": "ملغاة",
+    "connected": "متصل",
+    "disconnected": "غير متصل",
+    "expired": "منتهي الصلاحية",
+    "sent": "تم الإرسال",
+    "sending": "جارٍ الإرسال",
+    "pending": "معلق",
+    "failed": "فشل",
+    "success": "نجاح",
+    "error": "خطأ",
+    "warning": "تحذير",
+    "info": "معلومات",
+    "online": "متصل",
+    "offline": "غير متصل",
+    "loading": "جارٍ التحميل",
+    "neutral": "محايد",
+    "scheduled": "مجدولة"
+  },
+  "navbar": {
+    "brand": "OpenZap",
+    "campaigns": "الحملات",
+    "lists": "القوائم",
+    "connections": "WhatsApp",
+    "quickStart": "البداية السريعة",
+    "apiStatusChecking": "API",
+    "connectedNumbers": "الأرقام المتصلة",
+    "online": "متصل",
+    "disconnected": "غير متصل",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج",
+    "updateAvailable": "تحديث متاح",
+    "updateVersion": "{version} متاح",
+    "updateNow": "تحديث الآن",
+    "updating": "جارٍ التحديث...",
+    "updateSuccess": "تم التحديث بنجاح",
+    "updateError": "فشل التحديث. يرجى المحاولة مرة أخرى.",
+    "developers": "API Keys"
+  },
+  "campaigns": {
+    "pageTitle": "الحملات",
+    "pageDescription": "إدارة وتتبع حملات WhatsApp الخاصة بك",
+    "newCampaign": "حملة جديدة",
+    "searchPlaceholder": "البحث في الحملات...",
+    "searchAriaLabel": "البحث في الحملات",
+    "status": {
+      "all": "الكل",
+      "active": "نشطة",
+      "completed": "مكتملة",
+      "scheduled": "مجدولة"
+    },
+    "table": {
+      "name": "الاسم",
+      "status": "الحالة",
+      "recipients": "المستلمون",
+      "sentBy": "تم الإرسال بواسطة",
+      "progress": "التقدم",
+      "interval": "الفاصل الزمني",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "progress": {
+      "sentOfTotal": "{sent}/{total}",
+      "failedSuffix": "({failed} فشل)"
+    },
+    "emptyWithSearchTitle": "لم يتم العثور على حملات",
+    "emptyWithSearchDescription": "حاول تعديل الفلاتر أو البحث.",
+    "emptyTitle": "لا توجد حملات",
+    "emptyDescription": "أنشئ حملتك الأولى لبدء إرسال الرسائل.",
+    "emptyAction": "إنشاء حملة",
+    "actions": {
+      "start": "بدء",
+      "pause": "إيقاف مؤقت",
+      "resume": "استئناف",
+      "deleteAriaLabel": "إزالة الحملة",
+      "startNow": "ابدأ الآن",
+      "edit": "تعديل",
+      "retryFailed": "إعادة المحاولة"
+    },
+    "deleteDialog": {
+      "title": "إزالة الحملة",
+      "description": "هل أنت متأكد أنك تريد إزالة هذه الحملة؟ ستُحذف جميع الرسائل المرتبطة. لا يمكن التراجع عن هذا الإجراء.",
+      "cancel": "إلغاء",
+      "confirm": "إزالة"
+    }
+  },
+  "campaignDetail": {
+    "backAriaLabel": "العودة إلى الحملات",
+    "errorTitle": "خطأ",
+    "errorStateTitle": "تعذر تحميل هذه الحملة",
+    "errorStateDescription": "تحقق من اتصالك وحاول مرة أخرى.",
+    "notFoundTitle": "الحملة غير موجودة",
+    "notFoundDescription": "ربما تمت إزالة هذه الحملة.",
+    "actions": {
+      "startCampaign": "بدء الحملة",
+      "pause": "إيقاف مؤقت",
+      "resume": "استئناف",
+      "deleteAriaLabel": "إزالة الحملة",
+      "startNow": "Start now",
+      "retryFailed": "إعادة المحاولة"
+    },
+    "progressCard": {
+      "title": "التقدم",
+      "sentOfTotal": "{sent} / {total} تم الإرسال",
+      "pending": "{pending} معلق",
+      "failed": "{failed} فشل",
+      "percentComplete": "{pct}% مكتمل",
+      "lastPhone": "الأخير: {phone}",
+      "nextMessageIn": "الرسالة التالية خلال {countdown}",
+      "sending": "جاري الإرسال...",
+      "allSent": "تم الإرسال بالكامل!",
+      "intervalNote": "الإرسال بفاصل {min}–{max} دقيقة (حماية)",
+      "eta": "{eta} متبقية"
+    },
+    "detailsCard": {
+      "title": "تفاصيل الحملة",
+      "recipients": "المستلمون",
+      "sentBy": "تم الإرسال بواسطة",
+      "whatsappNumber": "رقم WhatsApp",
+      "interval": "الفاصل الزمني",
+      "messageParts": "أجزاء الرسالة",
+      "failures": "الإخفاقات",
+      "lastError": "آخر خطأ"
+    },
+    "previewCard": {
+      "title": "معاينة",
+      "nameLabel": "الاسم:",
+      "sampleContact": "معاينة باستخدام {name} من القائمة المحددة.",
+      "selectListHint": "اختر قائمة للمعاينة باستخدام جهة اتصال حقيقية."
+    },
+    "messageCard": {
+      "title": "الرسالة والنسخ",
+      "partLabel": "الجزء {number}",
+      "originalLabel": "الأصلي:",
+      "variationsLabel": "النسخ ({count}):",
+      "singleVariation": "نسخة واحدة (النص الأصلي)."
+    },
+    "logCard": {
+      "title": "سجل الإرسال",
+      "searchPlaceholder": "البحث في المستلمين...",
+      "filters": {
+        "all": "الكل",
+        "sent": "تم الإرسال",
+        "pending": "معلق",
+        "failed": "فشل"
+      },
+      "noResults": "لم يتم العثور على مستلمين",
+      "noResultsForSearch": " لـ \"{search}\"",
+      "noLogYet": "لم يُسجل أي إرسال بعد",
+      "table": {
+        "recipient": "المستلم",
+        "phone": "الهاتف",
+        "status": "الحالة",
+        "sentAt": "تم الإرسال في",
+        "error": "خطأ",
+        "actions": "الإجراءات"
+      },
+      "pagination": {
+        "showing": "عرض {start}-{end} من {total}",
+        "previous": "السابق",
+        "next": "التالي",
+        "pageOf": "{page} / {totalPages}"
+      },
+      "retry": "حاول مرة أخرى",
+      "retrySuccess": "تمت إعادة الرسالة إلى قائمة الإرسال.",
+      "retryError": "تعذرت إعادة هذه الرسالة إلى قائمة الإرسال.",
+      "errorNotOnWhatsApp": "الرقم غير مسجل على واتساب"
+    },
+    "deleteDialog": {
+      "title": "إزالة الحملة",
+      "description": "هل أنت متأكد أنك تريد إزالة هذه الحملة؟ ستُحذف جميع الرسائل المرتبطة. لا يمكن التراجع عن هذا الإجراء.",
+      "cancel": "إلغاء",
+      "confirm": "إزالة"
+    },
+    "countdown": {
+      "now": "الآن",
+      "minutesSeconds": "{m}د {s}ث",
+      "seconds": "{s}ث"
+    },
+    "createdAt": "تم الإنشاء في {date}",
+    "rulesCard": {
+      "title": "قواعد الإرسال",
+      "description": "اضبط وتيرة الإرسال والمنطقة الزمنية ونافذة الإرسال المسموح بها. تنطبق التغييرات على الرسائل التي لم تُرسل بعد.",
+      "startAtLabel": "تاريخ ووقت البدء",
+      "timezoneLabel": "المنطقة الزمنية",
+      "minIntervalLabel": "الحد الأدنى للتأخير (ثوانٍ)",
+      "maxIntervalLabel": "الحد الأقصى للتأخير (ثوانٍ)",
+      "windowStartLabel": "بداية نافذة الإرسال",
+      "windowEndLabel": "نهاية نافذة الإرسال",
+      "save": "حفظ القواعد",
+      "saved": "تم حفظ قواعد الإرسال.",
+      "saveError": "تعذر حفظ قواعد الإرسال.",
+      "invalidInterval": "يجب أن يكون الحد الأدنى للتأخير أقل من الحد الأقصى.",
+      "invalidWindow": "حدد بداية ونهاية النافذة أو اتركهما فارغتين.",
+      "timezonePlaceholder": "ابحث حسب المدينة أو المنطقة الزمنية، مثل São Paulo أو UTC-03:00"
+    }
+  },
+  "newCampaign": {
+    "pageTitle": "حملة جديدة",
+    "pageDescription": "إنشاء حملة WhatsApp",
+    "settingsCard": {
+      "title": "الإعدادات",
+      "campaignNameLabel": "اسم الحملة",
+      "campaignNamePlaceholder": "حملة يناير",
+      "whatsappAccountLabel": "حساب WhatsApp",
+      "whatsappPlaceholder": "اختر WhatsApp",
+      "whatsappDisconnected": "(غير متصل)",
+      "noWhatsappAvailable": "لا يوجد WhatsApp متاح",
+      "whatsappDisconnectedWarning": "هذا WhatsApp غير متصل. اختر حسابًا آخر.",
+      "noConnectionsError": "تحتاج إلى إضافة WhatsApp قبل إنشاء حملة.",
+      "recipientsLabel": "المستلمون",
+      "recipientsPlaceholder": "اختر قائمة",
+      "recipientItemFormat": "{name} ({count} جهة اتصال)",
+      "minIntervalLabel": "الحد الأدنى للوقت بين الإرسال (ثوانٍ)",
+      "maxIntervalLabel": "الحد الأقصى للوقت بين الإرسال (ثوانٍ)",
+      "intervalHelp": "المدة بين رسالة وأخرى. يساعد في تجنب الحظر."
+    },
+    "previewCard": {
+      "title": "معاينة الرسالة",
+      "nameLabel": "الاسم:",
+      "sampleContact": "معاينة باستخدام {name} من القائمة المحددة.",
+      "selectListHint": "اختر قائمة للمعاينة باستخدام جهة اتصال حقيقية."
+    },
+    "messageCard": {
+      "title": "الرسالة",
+      "createVariations": "إنشاء نسخ بديلة",
+      "variationsOptionalHelp": "اختياري: أنشئ نسخًا بديلة أو أرسل الرسالة الأصلية إلى الجميع.",
+      "editorTab": "المحرر",
+      "variationsTab": "النسخ ({count})",
+      "noVariations": "لم يتم إنشاء نسخ. حاول مرة أخرى.",
+      "partLabel": "الجزء {number}",
+      "originalLabel": "الأصلي:",
+      "variationsLabel": "النسخ:",
+      "noBlockVariations": "لا توجد نسخ لهذا الجزء.",
+      "noBlocksFound": "لم يتم العثور على أجزاء نصية."
+    },
+    "cancel": "إلغاء",
+    "create": "إنشاء حملة",
+    "validation": {
+      "campaignNameRequired": "اسم الحملة مطلوب",
+      "whatsappRequired": "اختر حساب WhatsApp",
+      "listRequired": "اختر قائمة جهات اتصال",
+      "messageRequired": "أدخل رسالة",
+      "intervalInvalid": "يجب أن يكون الحد الأدنى للفاصل أقل من الحد الأقصى",
+      "scheduleRequired": "اختر تاريخ ووقت البدء المجدول",
+      "sendWindowInvalid": "حدد بداية ونهاية نافذة الإرسال أو اتركهما فارغتين"
+    },
+    "toasts": {
+      "messageFirst": "أدخل رسالة أولاً",
+      "variationsError": "تعذر إنشاء نسخ بديلة.",
+      "variationsCreated": "تم إنشاء النسخ بنجاح.",
+      "requiredFields": "املأ جميع الحقول المطلوبة",
+      "campaignCreateError": "تعذر إنشاء الحملة.",
+      "campaignCreated": "تم إنشاء الحملة بنجاح.",
+      "campaignSaved": "تم حفظ الحملة بنجاح!",
+      "campaignSaveError": "تعذر حفظ الحملة.",
+      "draftOnly": "يمكن تعديل مسودات الحملات فقط."
+    },
+    "scheduleCard": {
+      "title": "الجدولة ونافذة الإرسال",
+      "description": "اختر متى يمكن أن تبدأ الحملة وفي أي ساعات يمكنها إرسال الرسائل.",
+      "modeLabel": "وضع البدء",
+      "sendNow": "إرسال يدوي",
+      "schedule": "جدولة البدء",
+      "startAtLabel": "تاريخ ووقت البدء",
+      "timezoneLabel": "المنطقة الزمنية",
+      "windowStartLabel": "بداية نافذة الإرسال",
+      "windowEndLabel": "نهاية نافذة الإرسال",
+      "windowHelp": "اختياري. عند التحديد، تُرسل الرسائل فقط داخل هذه النافذة حسب منطقة الحملة الزمنية.",
+      "timezonePlaceholder": "ابحث حسب المدينة أو المنطقة الزمنية، مثل São Paulo أو UTC-03:00"
+    },
+    "editPageTitle": "تعديل الحملة",
+    "editPageDescription": "قم بتحديث مسودة حملتك قبل الإرسال.",
+    "save": "حفظ الحملة"
+  },
+  "contacts": {
+    "pageTitle": "القوائم",
+    "pageDescription": "إدارة قوائم جهات الاتصال",
+    "searchPlaceholder": "البحث في القوائم...",
+    "searchAriaLabel": "البحث في القوائم",
+    "newList": "قائمة جديدة",
+    "emptyWithSearchTitle": "لم يتم العثور على قوائم",
+    "emptyWithSearchDescription": "حاول تعديل بحثك.",
+    "emptyTitle": "لا توجد قوائم",
+    "emptyDescription": "أنشئ قائمة أو استورد CSV للبدء.",
+    "table": {
+      "name": "الاسم",
+      "contacts": "جهات الاتصال",
+      "description": "الوصف",
+      "actions": "الإجراءات",
+      "createdAt": "تاريخ الإنشاء"
+    },
+    "edit": "تعديل",
+    "deleteAriaLabel": "إزالة القائمة",
+    "createDialog": {
+      "title": "قائمة جهات اتصال جديدة",
+      "description": "أنشئ قائمة واستورد جهات اتصال عبر CSV إن أردت",
+      "nameLabel": "الاسم",
+      "namePlaceholder": "عملاء يناير",
+      "descriptionLabel": "الوصف (اختياري)",
+      "descriptionPlaceholder": "عملاء محتملون من يناير",
+      "importLabel": "استيراد CSV (اختياري)",
+      "dropzoneIdle": "اسحب ملف CSV أو انقر للاختيار",
+      "dropzoneDragging": "أفلت الملف هنا",
+      "dropzoneFileSelected": "انقر لتغيير الملف",
+      "cancel": "إلغاء",
+      "createAndImport": "إنشاء واستيراد",
+      "createList": "إنشاء قائمة"
+    },
+    "uploadDialog": {
+      "title": "استيراد جهات اتصال",
+      "description": "اسحب ملف CSV أو انقر للاختيار"
+    },
+    "deleteDialog": {
+      "title": "إزالة القائمة",
+      "description": "هل أنت متأكد أنك تريد إزالة هذه القائمة؟ ستُحذف جميع جهات الاتصال وقد تتوقف الحملات التي تستخدم هذه القائمة. لا يمكن التراجع عن هذا الإجراء.",
+      "cancel": "إلغاء",
+      "confirm": "إزالة"
+    },
+    "csvProcessing": {
+      "analyzing": "جاري تحليل الملف...",
+      "saving": "جاري حفظ {count} جهة اتصال..."
+    },
+    "errors": {
+      "noValidContacts": "لم يتم العثور على جهات اتصال صالحة في الملف",
+      "csvProcessError": "خطأ في معالجة ملف CSV",
+      "csvSaveError": "خطأ في حفظ جهات الاتصال",
+      "onlyCsvAllowed": "يُسمح فقط بملفات CSV",
+      "createListFailed": "تعذر إنشاء هذه القائمة",
+      "createListError": "تعذر إنشاء القائمة",
+      "deleteListFailed": "تعذر إزالة هذه القائمة",
+      "importError": "خطأ في الاستيراد",
+      "sessionExpired": "لم تعد جلستك صالحة. يرجى تسجيل الدخول مرة أخرى قبل استيراد جهات الاتصال."
+    },
+    "createSuccess": {
+      "default": "تم إنشاء القائمة بنجاح!",
+      "withImport": "تم إنشاء القائمة واستيراد جهات الاتصال!"
+    },
+    "deleteSuccess": {
+      "default": "تمت إزالة القائمة بنجاح!"
+    },
+    "importSuccess": {
+      "default": "تم استيراد {count} جهة اتصال!"
+    },
+    "importDialog": {
+      "title": "استيراد جهات اتصال",
+      "description": "اسحب ملف CSV أو انقر للاختيار",
+      "cancel": "إلغاء",
+      "import": "استيراد"
+    }
+  },
+  "contactDetail": {
+    "backToLists": "العودة إلى القوائم",
+    "back": "رجوع",
+    "notFoundTitle": "القائمة غير موجودة",
+    "notFoundDescription": "هذه القائمة غير موجودة أو تمت إزالتها.",
+    "contactCount": "{count, plural, one {جهة اتصال واحدة} other {# جهات اتصال}}",
+    "createdAt": "تم الإنشاء في {date}",
+    "editList": "تعديل",
+    "removeList": "إزالة",
+    "searchPlaceholder": "البحث في جهات الاتصال...",
+    "searchAriaLabel": "البحث في جهات الاتصال",
+    "importCsv": "استيراد CSV",
+    "addContact": "إضافة",
+    "table": {
+      "name": "الاسم",
+      "firstName": "الاسم الأول",
+      "phone": "الهاتف",
+      "actions": "الإجراءات"
+    },
+    "emptyWithSearchTitle": "لم يتم العثور على جهات اتصال",
+    "emptyWithSearchDescription": "حاول تعديل بحثك.",
+    "emptyTitle": "لا توجد جهات اتصال",
+    "emptyDescription": "أضف جهات اتصال يدويًا أو استورد CSV.",
+    "pagination": {
+      "showing": "عرض {start}-{end} من {total} جهة اتصال",
+      "pageOf": "صفحة {page} من {totalPages}"
+    },
+    "addDialog": {
+      "title": "إضافة جهة اتصال",
+      "description": "أضف جهة اتصال يدويًا إلى القائمة",
+      "fullNameLabel": "الاسم الكامل",
+      "fullNamePlaceholder": "جون سميث",
+      "firstNameLabel": "الاسم الأول (اختياري)",
+      "firstNamePlaceholder": "جون",
+      "phoneLabel": "الهاتف",
+      "phonePlaceholder": "14155552671",
+      "phoneHelp": "استخدم التنسيق الكامل مع رمز الدولة، مثال: 14155552671",
+      "cancel": "إلغاء",
+      "add": "إضافة"
+    },
+    "editDialog": {
+      "title": "تعديل جهة الاتصال",
+      "description": "تحديث بيانات جهة الاتصال",
+      "fullNameLabel": "الاسم الكامل",
+      "firstNameLabel": "الاسم الأول",
+      "phoneLabel": "الهاتف",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "deleteContactDialog": {
+      "title": "إزالة جهة الاتصال",
+      "description": "هل أنت متأكد أنك تريد إزالة جهة الاتصال هذه؟ لا يمكن التراجع عن هذا الإجراء.",
+      "cancel": "إلغاء",
+      "confirm": "إزالة"
+    },
+    "importDialog": {
+      "title": "استيراد جهات اتصال",
+      "description": "اسحب ملف CSV أو انقر للاختيار",
+      "dropzoneIdle": "اسحب ملف CSV أو انقر للاختيار",
+      "dropzoneDragging": "أفلت الملف هنا",
+      "dropzoneFileSelected": "انقر لتغيير الملف",
+      "cancel": "إلغاء",
+      "import": "استيراد"
+    },
+    "editListDialog": {
+      "title": "تعديل القائمة",
+      "description": "تحديث تفاصيل القائمة",
+      "nameLabel": "الاسم",
+      "descriptionLabel": "الوصف",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "deleteListDialog": {
+      "title": "إزالة القائمة",
+      "description": "هل أنت متأكد أنك تريد إزالة القائمة \"{name}\"؟ ستُحذف جميع جهات الاتصال وقد تتوقف الحملات النشطة.",
+      "cancel": "إلغاء",
+      "confirm": "إزالة"
+    },
+    "csvProcessing": {
+      "analyzing": "جاري تحليل الملف...",
+      "saving": "جاري حفظ {count} جهة اتصال..."
+    },
+    "errors": {
+      "noValidContacts": "لم يتم العثور على جهات اتصال صالحة في الملف",
+      "csvProcessError": "خطأ في معالجة ملف CSV",
+      "csvSaveError": "خطأ في حفظ جهات الاتصال",
+      "importError": "خطأ في الاستيراد"
+    },
+    "importSuccess": {
+      "default": "تم استيراد {count} جهة اتصال!"
+    },
+    "toast": {
+      "contactAdded": "تمت إضافة جهة الاتصال!",
+      "addContactError": "خطأ في إضافة جهة الاتصال",
+      "contactUpdated": "تم تحديث جهة الاتصال!",
+      "updateContactError": "خطأ في تحديث جهة الاتصال",
+      "contactRemoved": "تمت إزالة جهة الاتصال",
+      "removeContactError": "خطأ في إزالة جهة الاتصال",
+      "contactsImported": "تم استيراد {count} جهة اتصال!",
+      "importError": "خطأ في الاستيراد",
+      "listUpdated": "تم تحديث القائمة بنجاح!",
+      "updateListError": "تعذر تحديث هذه القائمة",
+      "listRemoved": "تمت إزالة القائمة",
+      "removeListError": "خطأ في إزالة القائمة"
+    },
+    "editContactAriaLabel": "تعديل جهة الاتصال {name}",
+    "deleteContactAriaLabel": "إزالة جهة الاتصال {name}",
+    "importDialogAriaLabel": "منطقة إفلات لاستيراد ملف CSV"
+  },
+  "connections": {
+    "pageTitle": "WhatsApp المتصلة",
+    "pageDescription": "إدارة أرقام WhatsApp المتصلة",
+    "connectedDescription": "{count, plural, one {حساب WhatsApp متصل} other {# حسابات WhatsApp متصلة}}",
+    "noConnectionsDescription": "اتصل بـ WhatsApp لبدء إرسال الرسائل",
+    "connectButton": "ربط WhatsApp",
+    "createDialog": {
+      "title": "إضافة WhatsApp",
+      "description": "أعطه اسمًا لتحديد هذا WhatsApp",
+      "nameLabel": "اسم WhatsApp",
+      "namePlaceholder": "مثال: WhatsApp الشخصي، WhatsApp التجاري...",
+      "cancel": "إلغاء",
+      "create": "إنشاء"
+    },
+    "emptyState": {
+      "title": "لا يوجد WhatsApp متصل",
+      "description": "أضف رقم إرسال.",
+      "action": "ربط WhatsApp"
+    },
+    "table": {
+      "account": "الحساب",
+      "phone": "الهاتف",
+      "status": "الحالة",
+      "created": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "card": {
+      "numberNotIdentified": "الرقم غير محدد",
+      "disconnected": "غير متصل",
+      "createdAt": "تم الإنشاء في {date}",
+      "connected": "متصل",
+      "connect": "ربط"
+    },
+    "ariaLabels": {
+      "rename": "إعادة تسمية الاتصال",
+      "remove": "إزالة الاتصال"
+    },
+    "qrDialog": {
+      "title": "ربط WhatsApp",
+      "waiting": "في انتظار رمز QR...",
+      "scanQr": "امسح رمز QR باستخدام WhatsApp الخاص بك",
+      "starting": "جاري بدء الجلسة...",
+      "authenticating": "جاري المصادقة...",
+      "timeout": "انتهى الوقت. أغلق وحاول مرة أخرى.",
+      "scanBeforeExpire": "امسح قبل انتهاء الصلاحية",
+      "qrExpired": "انتهت صلاحية رمز QR، جاري إنشاء رمز جديد...",
+      "countdownSeconds": "{seconds}ث",
+      "howToConnect": "كيفية الربط",
+      "step1": "افتح WhatsApp على هاتفك",
+      "step2": "اضغط على القائمة (⋮) → الأجهزة المرتبطة",
+      "step3": "اضغط على ربط جهاز",
+      "step4": "وجه الكاميرا نحو رمز QR أعلاه",
+      "expiredMessage": "انتهت صلاحية رمز QR. في انتظار رمز جديد..."
+    },
+    "editDialog": {
+      "title": "إعادة تسمية WhatsApp",
+      "description": "غيّر الاسم لتحديد هذا WhatsApp",
+      "nameLabel": "اسم WhatsApp",
+      "namePlaceholder": "WhatsApp الخاص بي",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "deleteDialog": {
+      "title": "إزالة WhatsApp",
+      "description": "هل أنت متأكد أنك تريد إزالة هذا WhatsApp؟ لا يمكن التراجع عن هذا الإجراء.",
+      "cancel": "إلغاء",
+      "confirm": "إزالة"
+    },
+    "toasts": {
+      "created": "تمت إضافة WhatsApp!",
+      "createError": "تعذر إضافة هذا WhatsApp. جرب اسمًا آخر.",
+      "renamed": "تمت إعادة تسمية WhatsApp!",
+      "saveError": "تعذر حفظ التغييرات.",
+      "deleted": "تمت إزالة WhatsApp",
+      "deleteError": "تعذر إزالة هذا WhatsApp.",
+      "removeError": "خطأ في الإزالة",
+      "connected": "تم ربط WhatsApp!",
+      "connectError": "خطأ في الربط",
+      "staleWarning": "{count} WhatsApp(s) تم فصل الاتصال بعد إعادة تشغيل الخادم. انقر على \"ربط\" للاستعادة.",
+      "reconnectNeeded": "يحتاج واتساب \"{name}\" إلى إعادة الاتصال. اذهب إلى الإعدادات وامسح رمز QR."
+    }
+  },
+  "quickStart": {
+    "pageTitle": "البداية السريعة",
+    "pageDescription": "اتبع الخطوات أدناه لبدء إرسال الرسائل عبر WhatsApp.",
+    "stepsCompleted": "اكتمل {done} / {total} خطوات",
+    "goToCampaigns": "الذهاب إلى الحملات",
+    "steps": {
+      "connectWhatsapp": {
+        "title": "ربط WhatsApp",
+        "description": "أضف رقم الإرسال للحملات.",
+        "action": "ربط",
+        "doneAction": "تم الربط"
+      },
+      "createList": {
+        "title": "إنشاء قائمة جهات اتصال",
+        "description": "استورد جهات الاتصال أو أضفها يدويًا.",
+        "action": "إنشاء قائمة",
+        "doneAction": "تم إنشاء القائمة"
+      },
+      "sendCampaign": {
+        "title": "إرسال الحملة الأولى",
+        "description": "اختر قائمة، اكتب الرسالة، وأرسل.",
+        "action": "حملة جديدة",
+        "doneAction": "تم إنشاء الحملة"
+      },
+      "openAiKey": {
+        "title": "إضافة مفتاح OpenAI",
+        "description": "فعّل تنويعات الرسائل الاختيارية.",
+        "action": "إضافة المفتاح",
+        "doneAction": "تمت إضافة المفتاح"
+      }
+    },
+    "hint": "يمكنك الوصول إلى كل خطوة في أي وقت من القائمة العلوية."
+  },
+  "profile": {
+    "pageTitle": "الملف الشخصي",
+    "backAriaLabel": "العودة إلى الحملات",
+    "personalInfo": {
+      "title": "المعلومات الشخصية",
+      "subtitle": "حدّث الاسم والبريد الإلكتروني"
+    },
+    "security": {
+      "title": "الأمان",
+      "subtitle": "غيّر كلمة المرور",
+      "helpText": "استخدم كلمة مرور قوية لا تقل عن 6 أحرف.",
+      "save": "تحديث كلمة المرور"
+    },
+    "email": {
+      "label": "البريد الإلكتروني",
+      "placeholder": "you@email.com",
+      "helpText": "يُستخدم هذا البريد الإلكتروني لتسجيل الدخول."
+    },
+    "fullName": {
+      "label": "الاسم الكامل",
+      "placeholder": "اسمك"
+    },
+    "currentPassword": {
+      "label": "كلمة المرور الحالية",
+      "placeholder": "أدخل كلمة المرور الحالية"
+    },
+    "newPassword": {
+      "label": "كلمة المرور الجديدة",
+      "placeholder": "6 أحرف على الأقل"
+    },
+    "confirmPassword": {
+      "label": "تأكيد كلمة المرور",
+      "placeholder": "أعد كتابة كلمة المرور الجديدة"
+    },
+    "unsavedChanges": "ما زالت لديك تغييرات غير محفوظة",
+    "noChanges": "كل شيء جيد، لا توجد تغييرات",
+    "save": "حفظ",
+    "validation": {
+      "emailRequired": "البريد الإلكتروني مطلوب",
+      "emailInvalid": "أدخل بريدًا إلكترونيًا صالحًا",
+      "fullNameRequired": "الاسم مطلوب",
+      "currentPasswordRequired": "كلمة المرور الحالية مطلوبة",
+      "newPasswordRequired": "كلمة المرور الجديدة مطلوبة",
+      "passwordMinLength": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+      "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين"
+    },
+    "toasts": {
+      "nothingToSave": "لا توجد تغييرات للحفظ",
+      "profileUpdateError": "خطأ في تحديث الملف الشخصي",
+      "profileUpdated": "تم تحديث الملف الشخصي!",
+      "passwordUpdated": "تم تحديث كلمة المرور!",
+      "emailTaken": "هذا البريد الإلكتروني مستخدم بالفعل",
+      "currentPasswordInvalid": "كلمة المرور الحالية غير صحيحة",
+      "connectionError": "خطأ في الاتصال"
+    }
+  },
+  "auth": {
+    "brand": "OpenZap",
+    "tagline": "حملات WhatsApp على نطاق واسع",
+    "loginTitle": "تسجيل الدخول",
+    "registerTitle": "إنشاء حساب",
+    "setupTitle": "إعداد OpenZap",
+    "loginDescription": "سجل الدخول إلى حسابك للمتابعة",
+    "registerDescription": "املأ التفاصيل لإنشاء حسابك",
+    "setupDescription": "أنشئ أول حساب مشرف لهذا التثبيت الذاتي",
+    "setupNotice": "تظهر شاشة الإعداد هذه فقط عندما لا يوجد أي مشرف. بعد ذلك، تتم إضافة المستخدمين من الإعدادات.",
+    "managedAccess": "يدير المشرف وصول الفريق من الإعدادات.",
+    "fullName": {
+      "label": "الاسم الكامل",
+      "placeholder": "اسمك"
+    },
+    "email": {
+      "label": "البريد الإلكتروني",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "كلمة المرور",
+      "placeholder": "••••••••"
+    },
+    "submitLogin": "تسجيل الدخول",
+    "submitRegister": "إنشاء حساب",
+    "noAccount": "يدير المشرف وصول الفريق من الإعدادات.",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "createAccountLink": "",
+    "loginLink": "تسجيل الدخول",
+    "validation": {
+      "emailRequired": "البريد الإلكتروني مطلوب",
+      "emailInvalid": "أدخل بريدًا إلكترونيًا صالحًا",
+      "passwordRequired": "كلمة المرور مطلوبة",
+      "passwordMinLength": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+      "fullNameRequired": "الاسم مطلوب"
+    },
+    "toasts": {
+      "genericError": "حدث خطأ ما",
+      "accountCreated": "تم إنشاء الحساب بنجاح. سجّل الدخول للمتابعة.",
+      "connectionError": "خطأ في الاتصال. حاول مرة أخرى.",
+      "registrationClosed": "التسجيل مغلق. اطلب من مشرف إضافة أعضاء الفريق من الإعدادات.",
+      "setupLoadError": "تعذر التحقق من حالة الإعداد."
+    }
+  },
+  "forms": {
+    "campaignName": {
+      "label": "اسم الحملة",
+      "placeholder": "حملة يناير"
+    },
+    "whatsappAccount": {
+      "label": "حساب WhatsApp",
+      "placeholder": "اختر WhatsApp"
+    },
+    "recipients": {
+      "label": "المستلمون",
+      "placeholder": "اختر قائمة"
+    },
+    "minInterval": {
+      "label": "الحد الأدنى للوقت بين الإرسال (ثوانٍ)"
+    },
+    "maxInterval": {
+      "label": "الحد الأقصى للوقت بين الإرسال (ثوانٍ)"
+    },
+    "message": {
+      "label": "الرسالة"
+    },
+    "listName": {
+      "label": "الاسم",
+      "placeholder": "عملاء يناير"
+    },
+    "listDescription": {
+      "label": "الوصف (اختياري)",
+      "placeholder": "عملاء محتملون من يناير"
+    },
+    "contactFullName": {
+      "label": "الاسم الكامل",
+      "placeholder": "جون سميث"
+    },
+    "contactFirstName": {
+      "label": "الاسم الأول (اختياري)",
+      "placeholder": "جون"
+    },
+    "contactPhone": {
+      "label": "الهاتف",
+      "placeholder": "14155552671"
+    },
+    "connectionName": {
+      "label": "اسم WhatsApp",
+      "placeholder": "مثال: WhatsApp الشخصي، WhatsApp التجاري..."
+    },
+    "email": {
+      "label": "البريد الإلكتروني",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "كلمة المرور",
+      "placeholder": "••••••••"
+    },
+    "fullName": {
+      "label": "الاسم الكامل",
+      "placeholder": "اسمك"
+    }
+  },
+  "validation": {
+    "campaignNameRequired": "اسم الحملة مطلوب",
+    "whatsappRequired": "اختر حساب WhatsApp",
+    "listRequired": "اختر قائمة المستلمين",
+    "messageRequired": "أدخل رسالة",
+    "intervalInvalid": "يجب أن يكون الحد الأدنى أقل من الحد الأقصى",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailInvalid": "بريد إلكتروني غير صالح",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "passwordMinLength": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+    "nameRequired": "الاسم مطلوب",
+    "fillRequiredFields": "يرجى ملء جميع الحقول المطلوبة"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "إزالة",
+    "create": "إنشاء",
+    "add": "إضافة",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "search": "بحث",
+    "previous": "السابق",
+    "next": "التالي",
+    "loading": "جاري التحميل...",
+    "retry": "حاول مرة أخرى"
+  },
+  "toasts": {
+    "campaignCreated": "تم إنشاء الحملة بنجاح!",
+    "campaignDeleted": "تمت إزالة الحملة بنجاح!",
+    "campaignDeleteError": "تعذر إزالة هذه الحملة.",
+    "campaignDeletedShort": "تمت إزالة الحملة",
+    "campaignDeletedActiveError": "تعذر إزالة هذه الحملة. ربما هي نشطة.",
+    "campaignStarted": "تم بدء الحملة بنجاح!",
+    "campaignStartError": "تعذر بدء الحملة.",
+    "campaignStartErrorConnection": "تعذر بدء الحملة. تحقق مما إذا كان WhatsApp متصلًا.",
+    "campaignPaused": "تم إيقاف الحملة مؤقتًا بنجاح!",
+    "campaignPauseError": "تعذر إيقاف الحملة مؤقتًا.",
+    "campaignResumed": "تم استئناف الحملة بنجاح!",
+    "campaignResumeError": "تعذر استئناف الحملة.",
+    "messageRequiredFirst": "أدخل رسالة أولاً",
+    "variationsCreated": "تم إنشاء النسخ بنجاح!",
+    "variationsError": "تعذر إنشاء النسخ البديلة.",
+    "variationsSaveError": "تعذر حفظ الرسائل.",
+    "listCreated": "تم إنشاء القائمة بنجاح!",
+    "listCreatedWithImport": "تم إنشاء القائمة واستيراد جهات الاتصال!",
+    "listCreateError": "تعذر إنشاء القائمة",
+    "listCreatedShort": "تم إنشاء القائمة",
+    "listDeleted": "تمت إزالة القائمة بنجاح!",
+    "listDeleteError": "تعذر إزالة هذه القائمة. تحقق مما إذا كانت هناك حملات نشطة تستخدمها.",
+    "listDeleteGenericError": "تعذر إزالة هذه القائمة",
+    "contactsImported": "تم استيراد {count} جهة اتصال!",
+    "importError": "خطأ في الاستيراد",
+    "contactAdded": "تمت إضافة جهة الاتصال!",
+    "contactAddError": "خطأ في إضافة جهة الاتصال",
+    "contactUpdated": "تم تحديث جهة الاتصال!",
+    "contactUpdateError": "خطأ في تحديث جهة الاتصال",
+    "contactDeleted": "تمت إزالة جهة الاتصال",
+    "contactDeleteError": "خطأ في إزالة جهة الاتصال",
+    "listUpdated": "تم تحديث القائمة بنجاح!",
+    "listUpdateError": "تعذر تحديث هذه القائمة",
+    "whatsappAdded": "تمت إضافة WhatsApp!",
+    "whatsappAddError": "تعذر إضافة هذا WhatsApp. جرب اسمًا آخر.",
+    "whatsappRenamed": "تمت إعادة تسمية WhatsApp!",
+    "whatsappRenameError": "تعذر حفظ التغييرات.",
+    "whatsappRemoved": "تمت إزالة WhatsApp",
+    "whatsappRemoveError": "خطأ في الإزالة",
+    "whatsappConnected": "تم ربط WhatsApp!",
+    "whatsappConnectError": "خطأ في الربط",
+    "whatsappDisconnectedRestart": "{count} WhatsApp(s) تم فصل الاتصال بعد إعادة تشغيل الخادم. انقر على \"ربط\" للاستعادة.",
+    "profileUpdated": "تم تحديث الملف الشخصي!",
+    "noChangesToSave": "لا توجد تغييرات للحفظ",
+    "accountCreated": "تم إنشاء الحساب بنجاح! سجل الدخول للمتابعة.",
+    "retryQueued": "تمت إعادة {count} رسالة إلى قائمة الانتظار"
+  },
+  "errorState": {
+    "defaultTitle": "خطأ في تحميل البيانات",
+    "defaultDescription": "تعذر تحميل البيانات. حاول مرة أخرى.",
+    "retry": "حاول مرة أخرى"
+  },
+  "settings": {
+    "pageTitle": "الإعدادات",
+    "pageDescription": "إدارة الميزات الاختيارية لهذا التثبيت.",
+    "openAiCard": {
+      "title": "OpenAI للتنويعات",
+      "description": "يبقى المفتاح على الخادم ولا يُستخدم إلا عند طلب التنويعات.",
+      "optionalVariations": "التنويعات اختيارية. من دون مفتاح مُهيأ، ترسل الحملة الرسالة الأصلية نفسها تمامًا.",
+      "statusLabel": "الحالة:",
+      "configuredStatus": "مُهيأة ({source})",
+      "notConfiguredStatus": "غير مُهيأة",
+      "environmentSource": "البيئة",
+      "savedSource": "محفوظة بتشفير",
+      "apiKeyLabel": "مفتاح API من OpenAI",
+      "apiKeyPlaceholderConfigured": "المفتاح الحالي مخفي",
+      "apiKeyPlaceholderEmpty": "sk-...",
+      "modelLabel": "النموذج",
+      "modelHelp": "يوازن النموذج الافتراضي بين التكلفة والجودة للرسائل القصيرة.",
+      "removeDialog": {
+        "title": "إزالة مفتاح OpenAI",
+        "description": "سيتم حذف المفتاح المحفوظ نهائيًا.",
+        "cancel": "إلغاء",
+        "confirm": "إزالة المفتاح"
+      }
+    },
+    "actions": {
+      "removeSavedKey": "إزالة المفتاح المحفوظ",
+      "save": "حفظ"
+    },
+    "toasts": {
+      "loadError": "تعذر تحميل الإعدادات.",
+      "saveError": "تعذر حفظ الإعدادات.",
+      "invalidApiKey": "يجب أن يبدأ مفتاح OpenAI بـ sk-.",
+      "saved": "تم حفظ إعدادات OpenAI.",
+      "connectionError": "حدث خطأ في الاتصال أثناء حفظ الإعدادات.",
+      "usingEnvironmentKey": "يتم استخدام المفتاح المُهيأ في البيئة.",
+      "removed": "تمت إزالة المفتاح.",
+      "removeError": "تعذر إزالة المفتاح.",
+      "teamLoadError": "تعذر تحميل أعضاء الفريق.",
+      "teamInvalidInput": "أدخل بريدًا إلكترونيًا وكلمة مرور من 6 أحرف على الأقل.",
+      "teamSaveError": "تعذر إضافة عضو الفريق.",
+      "teamMemberAdded": "تمت إضافة عضو الفريق.",
+      "teamRemoveError": "تعذر إزالة عضو الفريق.",
+      "teamMemberRemoved": "تمت إزالة عضو الفريق."
+    },
+    "whatsappCard": {
+      "title": "اتصال WhatsApp",
+      "description": "أدر أرقام الإرسال."
+    },
+    "teamCard": {
+      "title": "أعضاء الفريق",
+      "description": "أضف الأشخاص الذين يمكنهم الوصول إلى تثبيت OpenZap هذا.",
+      "addMember": "إضافة عضو",
+      "adminOnly": "يمكن للمسؤولين فقط إضافة أعضاء الفريق أو إزالتهم.",
+      "you": "(أنت)",
+      "active": "نشط",
+      "removeAriaLabel": "إزالة {email}",
+      "table": {
+        "member": "عضو",
+        "role": "الدور",
+        "status": "الحالة",
+        "added": "تاريخ الإضافة",
+        "actions": "الإجراءات"
+      },
+      "roles": {
+        "admin": "مسؤول",
+        "member": "عضو"
+      },
+      "dialog": {
+        "title": "إضافة عضو إلى الفريق",
+        "description": "أنشئ حسابًا محليًا لشخص يحتاج إلى الوصول إلى هذا التثبيت.",
+        "nameLabel": "الاسم الكامل",
+        "namePlaceholder": "Ana Paula",
+        "emailLabel": "البريد الإلكتروني",
+        "emailPlaceholder": "ana@company.com",
+        "roleLabel": "الدور",
+        "passwordLabel": "كلمة المرور الأولية",
+        "passwordPlaceholder": "6 أحرف على الأقل",
+        "passwordHelp": "شارك كلمة المرور هذه بأمان. يمكن للعضو تغيير بيانات الملف الشخصي بعد تسجيل الدخول.",
+        "cancel": "إلغاء",
+        "create": "إنشاء عضو"
+      },
+      "removeDialog": {
+        "title": "إزالة عضو الفريق؟",
+        "description": "سيؤدي ذلك إلى إزالة {name} ({email}) من تثبيت OpenZap هذا. لن يتمكن من تسجيل الدخول بعد الآن.",
+        "fallbackDescription": "لن يتمكن هذا العضو من الوصول إلى تثبيت OpenZap هذا بعد الآن.",
+        "cancel": "إلغاء",
+        "confirm": "إزالة العضو",
+        "errors": {
+          "selfRemove": "لا يمكنك إزالة حسابك الخاص.",
+          "lastAdmin": "أضف مشرفًا آخر قبل إزالة هذا العضو.",
+          "memberHasData": "يمتلك هذا العضو قوائم أو حملات أو اتصالات WhatsApp. أعد تعيين هذه البيانات أو أزلها قبل حذف الحساب.",
+          "notFound": "عضو الفريق هذا لم يعد موجودًا.",
+          "sessionInvalid": "لم تعد جلستك صالحة. يرجى تسجيل الدخول مرة أخرى."
+        }
+      }
+    }
+  },
+  "messageEditor": {
+    "placeholder": "اكتب رسالتك...",
+    "bold": "غامق",
+    "italic": "مائل",
+    "bulletList": "قائمة نقطية",
+    "orderedList": "قائمة مرقمة",
+    "variables": "المتغيرات:",
+    "insertVariable": "إدراج متغير",
+    "noVariables": "لا توجد متغيرات"
+  },
+  "developers": {
+    "pageTitle": "المطورون",
+    "pageDescription": "إدارة مفاتيح API واستكشاف مرجع REST API",
+    "tabs": {
+      "apiKeys": "مفاتيح API",
+      "reference": "المرجع"
+    },
+    "apiKeys": {
+      "title": "مفاتيح API",
+      "description": "تُصادق المفاتيح على الطلبات الموجهة إلى REST API الخاص بـ OpenZap",
+      "createButton": "إنشاء مفتاح API",
+      "empty": "لا توجد مفاتيح API بعد. أنشئ مفتاحًا للبدء في التكامل.",
+      "emptyTitle": "لا توجد مفاتيح API بعد",
+      "emptyHint": "أنشئ مفتاحًا للبدء في التكامل مع OpenZap."
+    },
+    "table": {
+      "name": "الاسم",
+      "role": "الدور",
+      "prefix": "البادئة",
+      "lastUsed": "آخر استخدام",
+      "created": "تاريخ الإنشاء",
+      "status": "الحالة",
+      "actions": "الإجراءات",
+      "never": "لا يوجد"
+    },
+    "roles": {
+      "admin": "مدير",
+      "operator": "مشغّل"
+    },
+    "status": {
+      "active": "نشط",
+      "revoked": "مُلغى"
+    },
+    "actions": {
+      "revoke": "إلغاء",
+      "deleteAriaLabel": "حذف مفتاح API",
+      "revealAriaLabel": "عرض مفتاح API"
+    },
+    "createDialog": {
+      "title": "إنشاء مفتاح API",
+      "description": "أعطِ هذا المفتاح اسمًا واختر مستوى الوصول.",
+      "nameLabel": "اسم المفتاح",
+      "namePlaceholder": "تكاملي",
+      "roleLabel": "الدور",
+      "roleOperator": "مشغّل (إرسال الرسائل)",
+      "roleAdmin": "مدير (وصول كامل)",
+      "roleOperatorHelp": "يمكنه إرسال الرسائل وإدارة الجلسات. لا يمكنه إدارة المستخدمين أو مفاتيح API.",
+      "roleAdminHelp": "وصول كامل إلى جميع نقاط النهاية، بما في ذلك إدارة المستخدمين والمفاتيح.",
+      "apiKeyLabel": "مفتاح API الجديد",
+      "saveWarning": "احفظ هذا المفتاح الآن",
+      "saveWarningDetail": "لن يُعرض مرة أخرى. احفظه في مكان آمن.",
+      "done": "تم",
+      "cancel": "إلغاء",
+      "create": "إنشاء المفتاح"
+    },
+    "deleteDialog": {
+      "title": "حذف مفتاح API",
+      "description": "سيتم حذف هذا المفتاح نهائيًا وستتوقف التكاملات عن العمل.",
+      "cancel": "إلغاء",
+      "confirm": "حذف المفتاح",
+      "typeInstruction": "اكتب {word} للتأكيد:",
+      "typeWord": "حذف"
+    },
+    "toasts": {
+      "loadError": "تعذّر تحميل مفاتيح API.",
+      "nameRequired": "اسم المفتاح مطلوب.",
+      "createError": "تعذّر إنشاء مفتاح API.",
+      "revoked": "تم إلغاء مفتاح API.",
+      "revokeError": "تعذّر إلغاء هذا المفتاح.",
+      "deleted": "تم حذف مفتاح API.",
+      "deleteError": "تعذّر حذف هذا المفتاح."
+    },
+    "reference": {
+      "baseUrlTitle": "URL الأساسي لـ API",
+      "baseUrlDescription": "جميع نقاط النهاية نسبية إلى هذا URL الأساسي",
+      "baseUrlNotConfigured": "عيّن NEXT_PUBLIC_API_URL في بيئتك لعرض URL الأساسي هنا. مثال: http://your-server:2785/api",
+      "authTitle": "المصادقة",
+      "authDescription": "أدرج مفتاح API في كل طلب باستخدام أحد هذه الترويسات",
+      "authHeader": "ترويسات الطلب",
+      "quickStartTitle": "البداية السريعة",
+      "quickStartDescription": "استدعاءات API شائعة باستخدام curl",
+      "example1Title": "عرض الجلسات",
+      "example2Title": "إرسال رسالة نصية",
+      "example3Title": "عرض الـ Webhooks",
+      "swaggerTitle": "المرجع الكامل لـ API",
+      "swaggerDescription": "تصفّح جميع نقاط النهاية وجرّبها بشكل تفاعلي",
+      "openSwagger": "فتح مرجع API",
+      "openDirectDocs": "فتح الوثائق مباشرة",
+      "swaggerNote": "يحمّل المرجع التفاعلي مواصفات OpenAPI من خادم API قيد التشغيل."
+    },
+    "revokeDialog": {
+      "title": "إلغاء مفتاح API",
+      "description": "سيؤدي إلغاء هذا المفتاح إلى حظر جميع الطلبات التي تستخدمه فورًا.",
+      "typeInstruction": "اكتب {word} للتأكيد:",
+      "typeWord": "إلغاء",
+      "cancel": "إلغاء",
+      "confirm": "إلغاء المفتاح"
+    },
+    "apiRefCard": {
+      "title": "مرجع API",
+      "subtitle": "توثيق REST API",
+      "description": "دمج OpenZap في تطبيقك. أرسل الرسائل وقم بإعداد webhooks عبر HTTP.",
+      "cta": "عرض التوثيق"
+    },
+    "revealDialog": {
+      "title": "عرض مفتاح API",
+      "description": "أدخل كلمة المرور لعرض المفتاح الكامل.",
+      "passwordPlaceholder": "كلمة المرور",
+      "wrongPassword": "كلمة المرور غير صحيحة.",
+      "notStored": "تم إنشاء هذا المفتاح قبل ميزة العرض. احذفه وأعد إنشاءه.",
+      "error": "تعذر عرض المفتاح.",
+      "saveWarning": "انسخ هذا المفتاح الآن — لن يُعرض مرة أخرى.",
+      "done": "تم",
+      "cancel": "إلغاء",
+      "confirm": "عرض المفتاح"
+    }
+  }
+}

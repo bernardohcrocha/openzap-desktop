@@ -1,0 +1,1077 @@
+{
+  "metadata": {
+    "title": "OpenZap",
+    "description": "Buat dan kelola kampanye WhatsApp dalam skala besar"
+  },
+  "contactMapping": {
+    "title": "Konfirmasi pemetaan {count} kontak",
+    "analyzing": "Mendeteksi kolom file...",
+    "phone": "Telepon",
+    "name": "Nama lengkap",
+    "firstName": "Nama depan",
+    "notMapped": "Jangan petakan",
+    "customVariables": "Variabel tambahan yang tersedia di kampanye:",
+    "confirm": "Konfirmasi kolom",
+    "confirmed": "Kolom dikonfirmasi",
+    "confirmBeforeImport": "Konfirmasi kolom sebelum mengimpor.",
+    "phoneRequired": "Pilih kolom telepon.",
+    "analysisError": "Tidak dapat menganalisis kolom.",
+    "confirmError": "Tidak dapat mengonfirmasi impor.",
+    "reviewHelp": "Tinjau arti setiap kolom sebelum mengimpor.",
+    "sourceColumn": "Kolom file",
+    "exampleValue": "Contoh data",
+    "mapAs": "Petakan sebagai",
+    "customVariable": "Variabel khusus",
+    "ignoreColumn": "Abaikan kolom",
+    "phoneMapped": "Telepon teridentifikasi di: <header>{header}</header>",
+    "firstNameDerived": "Nama depan akan dibuat dari: <header>{header}</header>",
+    "variablesCount": "{count} variabel tambahan akan tersedia di kampanye.",
+    "duplicateVariable": "Setiap variabel khusus harus memiliki nama unik.",
+    "stepDescription": "Langkah 2 dari 2: tinjau kolom dan contoh yang terdeteksi.",
+    "back": "Kembali",
+    "continue": "Lanjutkan"
+  },
+  "statusBadge": {
+    "active": "Aktif",
+    "paused": "Dijeda",
+    "draft": "Draf",
+    "completed": "Selesai",
+    "cancelled": "Dibatalkan",
+    "connected": "Terhubung",
+    "disconnected": "Terputus",
+    "expired": "Kedaluwarsa",
+    "sent": "Terkirim",
+    "sending": "Mengirim",
+    "pending": "Tertunda",
+    "failed": "Gagal",
+    "success": "Berhasil",
+    "error": "Kesalahan",
+    "warning": "Peringatan",
+    "info": "Info",
+    "online": "Aktif",
+    "offline": "Luring",
+    "loading": "Memuat",
+    "neutral": "Netral",
+    "scheduled": "Terjadwal"
+  },
+  "navbar": {
+    "brand": "OpenZap",
+    "campaigns": "Kampanye",
+    "lists": "Daftar",
+    "connections": "WhatsApp",
+    "quickStart": "Mulai Cepat",
+    "apiStatusChecking": "API",
+    "connectedNumbers": "Nomor Terhubung",
+    "online": "Aktif",
+    "disconnected": "Terputus",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "logout": "Keluar",
+    "updateAvailable": "Pembaruan tersedia",
+    "updateVersion": "{version} tersedia",
+    "updateNow": "Perbarui sekarang",
+    "updating": "Memperbarui...",
+    "updateSuccess": "Berhasil diperbarui",
+    "updateError": "Pembaruan gagal. Silakan coba lagi.",
+    "developers": "API Keys"
+  },
+  "campaigns": {
+    "pageTitle": "Kampanye",
+    "pageDescription": "Kelola dan pantau kampanye WhatsApp Anda",
+    "newCampaign": "Kampanye Baru",
+    "searchPlaceholder": "Cari kampanye...",
+    "searchAriaLabel": "Cari kampanye",
+    "status": {
+      "all": "Semua",
+      "active": "Aktif",
+      "completed": "Selesai",
+      "scheduled": "Terjadwal"
+    },
+    "table": {
+      "name": "Nama",
+      "status": "Status",
+      "recipients": "Penerima",
+      "sentBy": "Dikirim Oleh",
+      "progress": "Progres",
+      "interval": "Interval",
+      "createdAt": "Dibuat Pada",
+      "actions": "Tindakan"
+    },
+    "progress": {
+      "sentOfTotal": "{sent}/{total}",
+      "failedSuffix": "({failed} gagal)"
+    },
+    "emptyWithSearchTitle": "Tidak ditemukan kampanye",
+    "emptyWithSearchDescription": "Coba sesuaikan filter atau pencarian.",
+    "emptyTitle": "Tidak ada kampanye",
+    "emptyDescription": "Buat kampanye pertama Anda untuk mulai mengirim pesan.",
+    "emptyAction": "Buat Kampanye",
+    "actions": {
+      "start": "Mulai",
+      "pause": "Jeda",
+      "resume": "Lanjutkan",
+      "deleteAriaLabel": "Hapus kampanye",
+      "startNow": "Mulai sekarang",
+      "edit": "Edit",
+      "retryFailed": "Coba Ulang Gagal"
+    },
+    "deleteDialog": {
+      "title": "Hapus Kampanye",
+      "description": "Apakah Anda yakin ingin menghapus kampanye ini? Semua pesan terkait akan dihapus. Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    }
+  },
+  "campaignDetail": {
+    "backAriaLabel": "Kembali ke kampanye",
+    "errorTitle": "Kesalahan",
+    "errorStateTitle": "Tidak dapat memuat kampanye ini",
+    "errorStateDescription": "Periksa koneksi Anda dan coba lagi.",
+    "notFoundTitle": "Kampanye tidak ditemukan",
+    "notFoundDescription": "Kampanye ini mungkin telah dihapus.",
+    "actions": {
+      "startCampaign": "Mulai Kampanye",
+      "pause": "Jeda",
+      "resume": "Lanjutkan",
+      "deleteAriaLabel": "Hapus kampanye",
+      "startNow": "Start now",
+      "retryFailed": "Coba Ulang Gagal"
+    },
+    "progressCard": {
+      "title": "Progres",
+      "sentOfTotal": "{sent} / {total} terkirim",
+      "pending": "{pending} tertunda",
+      "failed": "{failed} gagal",
+      "percentComplete": "{pct}% selesai",
+      "lastPhone": "Terakhir: {phone}",
+      "nextMessageIn": "Pesan berikutnya dalam {countdown}",
+      "sending": "Mengirim...",
+      "allSent": "Semua terkirim!",
+      "intervalNote": "Mengirim dengan interval {min}–{max} menit (anti-ban)",
+      "eta": "{eta} tersisa"
+    },
+    "detailsCard": {
+      "title": "Detail Kampanye",
+      "recipients": "Penerima",
+      "sentBy": "Dikirim Oleh",
+      "whatsappNumber": "Nomor WhatsApp",
+      "interval": "Interval",
+      "messageParts": "Bagian Pesan",
+      "failures": "Kegagalan",
+      "lastError": "Kesalahan Terakhir"
+    },
+    "previewCard": {
+      "title": "Pratinjau",
+      "nameLabel": "Nama:",
+      "sampleContact": "Pratinjau dengan {name} dari daftar terpilih.",
+      "selectListHint": "Pilih daftar untuk pratinjau dengan kontak nyata."
+    },
+    "messageCard": {
+      "title": "Pesan & Versi",
+      "partLabel": "Bagian {number}",
+      "originalLabel": "Asli:",
+      "variationsLabel": "Variasi ({count}):",
+      "singleVariation": "Satu variasi (teks asli)."
+    },
+    "logCard": {
+      "title": "Riwayat Pengiriman",
+      "searchPlaceholder": "Cari penerima...",
+      "filters": {
+        "all": "Semua",
+        "sent": "Terkirim",
+        "pending": "Tertunda",
+        "failed": "Gagal"
+      },
+      "noResults": "Tidak ditemukan penerima",
+      "noResultsForSearch": " untuk \"{search}\"",
+      "noLogYet": "Belum ada pengiriman tercatat",
+      "table": {
+        "recipient": "Penerima",
+        "phone": "Telepon",
+        "status": "Status",
+        "sentAt": "Dikirim Pada",
+        "error": "Kesalahan",
+        "actions": "Aksi"
+      },
+      "pagination": {
+        "showing": "Menampilkan {start}-{end} dari {total}",
+        "previous": "Sebelumnya",
+        "next": "Selanjutnya",
+        "pageOf": "{page} / {totalPages}"
+      },
+      "retry": "Coba lagi",
+      "retrySuccess": "Pesan dimasukkan lagi ke antrean.",
+      "retryError": "Gagal memasukkan pesan ini ke antrean ulang.",
+      "errorNotOnWhatsApp": "Nomor tidak terdaftar di WhatsApp"
+    },
+    "deleteDialog": {
+      "title": "Hapus Kampanye",
+      "description": "Apakah Anda yakin ingin menghapus kampanye ini? Semua pesan terkait akan dihapus. Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    },
+    "countdown": {
+      "now": "Sekarang",
+      "minutesSeconds": "{m}m {s}d",
+      "seconds": "{s}d"
+    },
+    "createdAt": "Dibuat pada {date}",
+    "rulesCard": {
+      "title": "Aturan pengiriman",
+      "description": "Atur ritme, zona waktu, dan jendela pengiriman. Perubahan berlaku untuk pesan yang belum terkirim.",
+      "startAtLabel": "Tanggal dan waktu mulai",
+      "timezoneLabel": "Zona waktu",
+      "minIntervalLabel": "Jeda minimum (detik)",
+      "maxIntervalLabel": "Jeda maksimum (detik)",
+      "windowStartLabel": "Awal jendela pengiriman",
+      "windowEndLabel": "Akhir jendela pengiriman",
+      "save": "Simpan aturan",
+      "saved": "Aturan pengiriman disimpan.",
+      "saveError": "Tidak dapat menyimpan aturan pengiriman.",
+      "invalidInterval": "Jeda minimum harus lebih kecil dari jeda maksimum.",
+      "invalidWindow": "Isi awal dan akhir jendela, atau kosongkan keduanya.",
+      "timezonePlaceholder": "Cari berdasarkan kota atau zona waktu, mis. São Paulo atau UTC-03:00"
+    }
+  },
+  "newCampaign": {
+    "pageTitle": "Kampanye Baru",
+    "pageDescription": "Buat kampanye WhatsApp Anda",
+    "settingsCard": {
+      "title": "Pengaturan",
+      "campaignNameLabel": "Nama Kampanye",
+      "campaignNamePlaceholder": "Kampanye Januari",
+      "whatsappAccountLabel": "Akun WhatsApp",
+      "whatsappPlaceholder": "Pilih WhatsApp",
+      "whatsappDisconnected": "(terputus)",
+      "noWhatsappAvailable": "Tidak ada WhatsApp tersedia",
+      "whatsappDisconnectedWarning": "WhatsApp ini terputus. Pilih yang lain.",
+      "noConnectionsError": "Anda perlu menambahkan WhatsApp sebelum membuat kampanye.",
+      "recipientsLabel": "Penerima",
+      "recipientsPlaceholder": "Pilih daftar",
+      "recipientItemFormat": "{name} ({count} kontak)",
+      "minIntervalLabel": "Waktu minimum antar pengiriman (detik)",
+      "maxIntervalLabel": "Waktu maksimum antar pengiriman (detik)",
+      "intervalHelp": "Berapa lama antar satu pesan dan pesan lainnya. Ini membantu menghindari pemblokiran."
+    },
+    "previewCard": {
+      "title": "Pratinjau Pesan",
+      "nameLabel": "Nama:",
+      "sampleContact": "Pratinjau dengan {name} dari daftar terpilih.",
+      "selectListHint": "Pilih daftar untuk pratinjau dengan kontak nyata."
+    },
+    "messageCard": {
+      "title": "Pesan",
+      "createVariations": "Buat versi alternatif",
+      "variationsOptionalHelp": "Opsional: buat versi alternatif, atau kirim pesan asli kepada semua penerima.",
+      "editorTab": "Editor teks",
+      "variationsTab": "Variasi ({count})",
+      "noVariations": "Tidak ada variasi yang dibuat. Coba lagi.",
+      "partLabel": "Bagian {number}",
+      "originalLabel": "Asli:",
+      "variationsLabel": "Variasi:",
+      "noBlockVariations": "Tidak ada variasi untuk bagian ini.",
+      "noBlocksFound": "Tidak ditemukan blok teks."
+    },
+    "cancel": "Batal",
+    "create": "Buat Kampanye",
+    "validation": {
+      "campaignNameRequired": "Nama kampanye wajib diisi",
+      "whatsappRequired": "Pilih akun WhatsApp",
+      "listRequired": "Pilih daftar kontak",
+      "messageRequired": "Masukkan pesan",
+      "intervalInvalid": "Interval minimum harus lebih kecil dari interval maksimum",
+      "scheduleRequired": "Pilih tanggal dan waktu mulai terjadwal",
+      "sendWindowInvalid": "Isi awal dan akhir jendela pengiriman, atau kosongkan keduanya"
+    },
+    "toasts": {
+      "messageFirst": "Masukkan pesan terlebih dahulu",
+      "variationsError": "Tidak dapat membuat versi alternatif.",
+      "variationsCreated": "Versi berhasil dibuat.",
+      "requiredFields": "Isi semua kolom wajib",
+      "campaignCreateError": "Tidak dapat membuat kampanye.",
+      "campaignCreated": "Kampanye berhasil dibuat.",
+      "campaignSaved": "Kampanye berhasil disimpan!",
+      "campaignSaveError": "Tidak dapat menyimpan kampanye.",
+      "draftOnly": "Hanya kampanye draft yang dapat diedit."
+    },
+    "scheduleCard": {
+      "title": "Jadwal dan jendela pengiriman",
+      "description": "Pilih kapan kampanye dapat mulai dan jam berapa pesan boleh dikirim.",
+      "modeLabel": "Mode mulai",
+      "sendNow": "Kirim manual",
+      "schedule": "Jadwalkan mulai",
+      "startAtLabel": "Tanggal dan waktu mulai",
+      "timezoneLabel": "Zona waktu",
+      "windowStartLabel": "Awal jendela pengiriman",
+      "windowEndLabel": "Akhir jendela pengiriman",
+      "windowHelp": "Opsional. Jika diatur, pesan hanya dikirim dalam jendela ini sesuai zona waktu kampanye.",
+      "timezonePlaceholder": "Cari berdasarkan kota atau zona waktu, mis. São Paulo atau UTC-03:00"
+    },
+    "editPageTitle": "Edit Kampanye",
+    "editPageDescription": "Perbarui draft kampanye Anda sebelum mengirim.",
+    "save": "Simpan Kampanye"
+  },
+  "contacts": {
+    "pageTitle": "Daftar",
+    "pageDescription": "Kelola daftar kontak Anda",
+    "searchPlaceholder": "Cari daftar...",
+    "searchAriaLabel": "Cari daftar",
+    "newList": "Daftar Baru",
+    "emptyWithSearchTitle": "Tidak ditemukan daftar",
+    "emptyWithSearchDescription": "Coba sesuaikan pencarian Anda.",
+    "emptyTitle": "Tidak ada daftar",
+    "emptyDescription": "Buat daftar atau impor CSV untuk memulai.",
+    "table": {
+      "name": "Nama",
+      "contacts": "Kontak",
+      "description": "Deskripsi",
+      "actions": "Tindakan",
+      "createdAt": "Dibuat"
+    },
+    "edit": "Sunting",
+    "deleteAriaLabel": "Hapus daftar",
+    "createDialog": {
+      "title": "Daftar Kontak Baru",
+      "description": "Buat daftar dan impor kontak melalui CSV jika Anda mau",
+      "nameLabel": "Nama",
+      "namePlaceholder": "Calon Pelanggan Januari",
+      "descriptionLabel": "Deskripsi (opsional)",
+      "descriptionPlaceholder": "Calon pelanggan potensial dari Januari",
+      "importLabel": "Impor CSV (opsional)",
+      "dropzoneIdle": "Seret CSV atau klik untuk memilih",
+      "dropzoneDragging": "Lepaskan file di sini",
+      "dropzoneFileSelected": "Klik untuk mengubah file",
+      "cancel": "Batal",
+      "createAndImport": "Buat & Impor",
+      "createList": "Buat Daftar"
+    },
+    "uploadDialog": {
+      "title": "Impor Kontak",
+      "description": "Seret file CSV atau klik untuk memilih"
+    },
+    "deleteDialog": {
+      "title": "Hapus Daftar",
+      "description": "Apakah Anda yakin ingin menghapus daftar ini? Semua kontak akan dihapus dan kampanye yang menggunakan daftar ini mungkin berhenti berfungsi. Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    },
+    "csvProcessing": {
+      "analyzing": "Menganalisis file...",
+      "saving": "Menyimpan {count} kontak..."
+    },
+    "errors": {
+      "noValidContacts": "Tidak ditemukan kontak yang valid dalam file",
+      "csvProcessError": "Kesalahan saat memproses file CSV",
+      "csvSaveError": "Kesalahan saat menyimpan kontak",
+      "onlyCsvAllowed": "Hanya file CSV yang diperbolehkan",
+      "createListFailed": "Tidak dapat membuat daftar ini",
+      "createListError": "Tidak dapat membuat daftar",
+      "deleteListFailed": "Tidak dapat menghapus daftar ini",
+      "importError": "Kesalahan saat mengimpor",
+      "sessionExpired": "Sesi Anda tidak lagi valid. Masuk lagi sebelum mengimpor kontak."
+    },
+    "createSuccess": {
+      "default": "Daftar berhasil dibuat!",
+      "withImport": "Daftar dibuat dan kontak berhasil diimpor!"
+    },
+    "deleteSuccess": {
+      "default": "Daftar berhasil dihapus!"
+    },
+    "importSuccess": {
+      "default": "{count} kontak berhasil diimpor!"
+    },
+    "importDialog": {
+      "title": "Impor Kontak",
+      "description": "Seret file CSV atau klik untuk memilih",
+      "cancel": "Batal",
+      "import": "Impor"
+    }
+  },
+  "contactDetail": {
+    "backToLists": "Kembali ke daftar",
+    "back": "Kembali",
+    "notFoundTitle": "Daftar tidak ditemukan",
+    "notFoundDescription": "Daftar ini tidak ada atau telah dihapus.",
+    "contactCount": "{count} kontak",
+    "createdAt": "Dibuat pada {date}",
+    "editList": "Sunting",
+    "removeList": "Hapus",
+    "searchPlaceholder": "Cari kontak...",
+    "searchAriaLabel": "Cari kontak",
+    "importCsv": "Impor CSV",
+    "addContact": "Tambah",
+    "table": {
+      "name": "Nama",
+      "firstName": "Nama Depan",
+      "phone": "Telepon",
+      "actions": "Tindakan"
+    },
+    "emptyWithSearchTitle": "Tidak ditemukan kontak",
+    "emptyWithSearchDescription": "Coba sesuaikan pencarian Anda.",
+    "emptyTitle": "Tidak ada kontak",
+    "emptyDescription": "Tambah kontak secara manual atau impor CSV.",
+    "pagination": {
+      "showing": "Menampilkan {start}-{end} dari {total} kontak",
+      "pageOf": "Halaman {page} dari {totalPages}"
+    },
+    "addDialog": {
+      "title": "Tambah Kontak",
+      "description": "Tambahkan kontak secara manual ke daftar",
+      "fullNameLabel": "Nama Lengkap",
+      "fullNamePlaceholder": "John Smith",
+      "firstNameLabel": "Nama Depan (opsional)",
+      "firstNamePlaceholder": "John",
+      "phoneLabel": "Telepon",
+      "phonePlaceholder": "14155552671",
+      "phoneHelp": "Gunakan format lengkap dengan kode negara, contoh: 14155552671",
+      "cancel": "Batal",
+      "add": "Tambah"
+    },
+    "editDialog": {
+      "title": "Sunting Kontak",
+      "description": "Perbarui detail kontak",
+      "fullNameLabel": "Nama Lengkap",
+      "firstNameLabel": "Nama Depan",
+      "phoneLabel": "Telepon",
+      "cancel": "Batal",
+      "save": "Simpan"
+    },
+    "deleteContactDialog": {
+      "title": "Hapus Kontak",
+      "description": "Apakah Anda yakin ingin menghapus kontak ini? Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    },
+    "importDialog": {
+      "title": "Impor Kontak",
+      "description": "Seret file CSV atau klik untuk memilih",
+      "dropzoneIdle": "Seret CSV atau klik untuk memilih",
+      "dropzoneDragging": "Lepaskan file di sini",
+      "dropzoneFileSelected": "Klik untuk mengubah file",
+      "cancel": "Batal",
+      "import": "Impor"
+    },
+    "editListDialog": {
+      "title": "Sunting Daftar",
+      "description": "Perbarui detail daftar",
+      "nameLabel": "Nama",
+      "descriptionLabel": "Deskripsi",
+      "cancel": "Batal",
+      "save": "Simpan"
+    },
+    "deleteListDialog": {
+      "title": "Hapus Daftar",
+      "description": "Apakah Anda yakin ingin menghapus daftar \"{name}\"? Semua kontak akan dihapus dan kampanye aktif mungkin berhenti.",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    },
+    "csvProcessing": {
+      "analyzing": "Menganalisis file...",
+      "saving": "Menyimpan {count} kontak..."
+    },
+    "errors": {
+      "noValidContacts": "Tidak ditemukan kontak yang valid dalam file",
+      "csvProcessError": "Kesalahan saat memproses file CSV",
+      "csvSaveError": "Kesalahan saat menyimpan kontak",
+      "importError": "Kesalahan saat mengimpor"
+    },
+    "importSuccess": {
+      "default": "{count} kontak berhasil diimpor!"
+    },
+    "toast": {
+      "contactAdded": "Kontak berhasil ditambahkan!",
+      "addContactError": "Kesalahan saat menambahkan kontak",
+      "contactUpdated": "Kontak berhasil diperbarui!",
+      "updateContactError": "Kesalahan saat memperbarui kontak",
+      "contactRemoved": "Kontak berhasil dihapus",
+      "removeContactError": "Kesalahan saat menghapus kontak",
+      "contactsImported": "{count} kontak berhasil diimpor!",
+      "importError": "Kesalahan saat mengimpor",
+      "listUpdated": "Daftar berhasil diperbarui!",
+      "updateListError": "Tidak dapat memperbarui daftar ini",
+      "listRemoved": "Daftar berhasil dihapus",
+      "removeListError": "Kesalahan saat menghapus daftar"
+    },
+    "editContactAriaLabel": "Sunting kontak {name}",
+    "deleteContactAriaLabel": "Hapus kontak {name}",
+    "importDialogAriaLabel": "Zona lepas untuk impor file CSV"
+  },
+  "connections": {
+    "pageTitle": "WhatsApp Terhubung",
+    "pageDescription": "Kelola nomor WhatsApp yang terhubung",
+    "connectedDescription": "{count} akun WhatsApp terhubung",
+    "noConnectionsDescription": "Hubungkan WhatsApp untuk mulai mengirim pesan",
+    "connectButton": "Hubungkan WhatsApp",
+    "createDialog": {
+      "title": "Tambah WhatsApp",
+      "description": "Beri nama untuk mengidentifikasi WhatsApp ini",
+      "nameLabel": "Nama WhatsApp",
+      "namePlaceholder": "Misal: WhatsApp Pribadi, WhatsApp Bisnis...",
+      "cancel": "Batal",
+      "create": "Buat"
+    },
+    "emptyState": {
+      "title": "Tidak ada WhatsApp terhubung",
+      "description": "Tambahkan nomor pengirim.",
+      "action": "Hubungkan WhatsApp"
+    },
+    "table": {
+      "account": "Akun",
+      "phone": "Telepon",
+      "status": "Status",
+      "created": "Dibuat",
+      "actions": "Aksi"
+    },
+    "card": {
+      "numberNotIdentified": "Nomor tidak teridentifikasi",
+      "disconnected": "Terputus",
+      "createdAt": "Dibuat pada {date}",
+      "connected": "Terhubung",
+      "connect": "Hubungkan"
+    },
+    "ariaLabels": {
+      "rename": "Ubah nama koneksi",
+      "remove": "Hapus koneksi"
+    },
+    "qrDialog": {
+      "title": "Hubungkan WhatsApp",
+      "waiting": "Menunggu Kode QR...",
+      "scanQr": "Pindai Kode QR dengan WhatsApp Anda",
+      "starting": "Memulai sesi...",
+      "authenticating": "Mengautentikasi...",
+      "timeout": "Waktu habis. Tutup dan coba lagi.",
+      "scanBeforeExpire": "Pindai sebelum kedaluwarsa",
+      "qrExpired": "QR kedaluwarsa, membuat yang baru...",
+      "countdownSeconds": "{seconds}d",
+      "howToConnect": "Cara menghubungkan",
+      "step1": "Buka WhatsApp di ponsel Anda",
+      "step2": "Ketuk Menu (⋮) → Perangkat Tertaut",
+      "step3": "Ketuk Tautkan Perangkat",
+      "step4": "Arahkan kamera ke Kode QR di atas",
+      "expiredMessage": "QR kedaluwarsa. Menunggu kode baru..."
+    },
+    "editDialog": {
+      "title": "Ubah Nama WhatsApp",
+      "description": "Ubah nama untuk mengidentifikasi WhatsApp ini",
+      "nameLabel": "Nama WhatsApp",
+      "namePlaceholder": "WhatsApp Saya",
+      "cancel": "Batal",
+      "save": "Simpan"
+    },
+    "deleteDialog": {
+      "title": "Hapus WhatsApp",
+      "description": "Apakah Anda yakin ingin menghapus WhatsApp ini? Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "confirm": "Hapus"
+    },
+    "toasts": {
+      "created": "WhatsApp berhasil ditambahkan!",
+      "createError": "Tidak dapat menambahkan WhatsApp ini. Coba nama lain.",
+      "renamed": "Nama WhatsApp berhasil diubah!",
+      "saveError": "Tidak dapat menyimpan perubahan.",
+      "deleted": "WhatsApp berhasil dihapus",
+      "deleteError": "Tidak dapat menghapus WhatsApp ini.",
+      "removeError": "Kesalahan saat menghapus",
+      "connected": "WhatsApp berhasil terhubung!",
+      "connectError": "Kesalahan saat menghubungkan",
+      "staleWarning": "{count} WhatsApp(s) terputus setelah server di-restart. Klik \"Hubungkan\" untuk memulihkan.",
+      "reconnectNeeded": "WhatsApp \"{name}\" perlu disambungkan kembali. Buka Pengaturan dan scan QR code."
+    }
+  },
+  "quickStart": {
+    "pageTitle": "Mulai Cepat",
+    "pageDescription": "Ikuti langkah-langkah di bawah untuk mulai mengirim pesan melalui WhatsApp.",
+    "stepsCompleted": "{done} / {total} langkah selesai",
+    "goToCampaigns": "Ke Kampanye",
+    "steps": {
+      "connectWhatsapp": {
+        "title": "Hubungkan WhatsApp",
+        "description": "Tambahkan nomor pengirim kampanye.",
+        "action": "Hubungkan",
+        "doneAction": "Terhubung"
+      },
+      "createList": {
+        "title": "Buat daftar kontak",
+        "description": "Impor kontak atau tambahkan manual.",
+        "action": "Buat daftar",
+        "doneAction": "Daftar dibuat"
+      },
+      "sendCampaign": {
+        "title": "Kirim kampanye pertama",
+        "description": "Pilih daftar, tulis pesan, lalu kirim.",
+        "action": "Kampanye baru",
+        "doneAction": "Kampanye dibuat"
+      },
+      "openAiKey": {
+        "title": "Tambahkan kunci OpenAI",
+        "description": "Aktifkan variasi pesan opsional.",
+        "action": "Tambahkan kunci",
+        "doneAction": "Kunci ditambahkan"
+      }
+    },
+    "hint": "Anda dapat mengakses setiap langkah kapan saja dari menu atas."
+  },
+  "profile": {
+    "pageTitle": "Profil",
+    "backAriaLabel": "Kembali ke kampanye",
+    "personalInfo": {
+      "title": "Informasi pribadi",
+      "subtitle": "Perbarui nama dan email Anda"
+    },
+    "security": {
+      "title": "Keamanan",
+      "subtitle": "Ubah kata sandi Anda",
+      "helpText": "Gunakan kata sandi kuat dengan minimal 6 karakter.",
+      "save": "Perbarui kata sandi"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "anda@email.com",
+      "helpText": "Email ini digunakan untuk masuk."
+    },
+    "fullName": {
+      "label": "Nama lengkap",
+      "placeholder": "Nama Anda"
+    },
+    "currentPassword": {
+      "label": "Kata sandi saat ini",
+      "placeholder": "Masukkan kata sandi saat ini"
+    },
+    "newPassword": {
+      "label": "Kata sandi baru",
+      "placeholder": "Minimal 6 karakter"
+    },
+    "confirmPassword": {
+      "label": "Konfirmasi kata sandi",
+      "placeholder": "Ulangi kata sandi baru"
+    },
+    "unsavedChanges": "Anda masih memiliki perubahan yang belum disimpan",
+    "noChanges": "Semua baik, tidak ada perubahan",
+    "save": "Simpan",
+    "validation": {
+      "emailRequired": "Email wajib diisi",
+      "emailInvalid": "Masukkan email yang valid",
+      "fullNameRequired": "Nama wajib diisi",
+      "currentPasswordRequired": "Kata sandi saat ini wajib diisi",
+      "newPasswordRequired": "Kata sandi baru wajib diisi",
+      "passwordMinLength": "Kata sandi minimal 6 karakter",
+      "passwordsDoNotMatch": "Kata sandi tidak cocok"
+    },
+    "toasts": {
+      "nothingToSave": "Tidak ada perubahan untuk disimpan",
+      "profileUpdateError": "Gagal memperbarui profil",
+      "profileUpdated": "Profil diperbarui!",
+      "passwordUpdated": "Kata sandi diperbarui!",
+      "emailTaken": "Email ini sudah digunakan",
+      "currentPasswordInvalid": "Kata sandi saat ini salah",
+      "connectionError": "Kesalahan koneksi"
+    }
+  },
+  "auth": {
+    "brand": "OpenZap",
+    "tagline": "Kampanye WhatsApp dalam skala besar",
+    "loginTitle": "Masuk",
+    "registerTitle": "Buat Akun",
+    "setupTitle": "Siapkan OpenZap",
+    "loginDescription": "Masuk ke akun Anda untuk melanjutkan",
+    "registerDescription": "Isi detail untuk membuat akun Anda",
+    "setupDescription": "Buat akun admin pertama untuk instalasi self-hosted ini",
+    "setupNotice": "Layar setup ini hanya muncul selama belum ada admin. Setelah itu, pengguna baru ditambahkan dari Settings.",
+    "managedAccess": "Akses tim dikelola oleh admin di Settings.",
+    "fullName": {
+      "label": "Nama Lengkap",
+      "placeholder": "Nama Anda"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "Kata Sandi",
+      "placeholder": "••••••••"
+    },
+    "submitLogin": "Masuk",
+    "submitRegister": "Buat Akun",
+    "noAccount": "Akses tim dikelola oleh admin di Settings.",
+    "hasAccount": "Sudah punya akun?",
+    "createAccountLink": "",
+    "loginLink": "Masuk",
+    "validation": {
+      "emailRequired": "Email wajib diisi",
+      "emailInvalid": "Masukkan email yang valid",
+      "passwordRequired": "Kata sandi wajib diisi",
+      "passwordMinLength": "Kata sandi minimal 6 karakter",
+      "fullNameRequired": "Nama wajib diisi"
+    },
+    "toasts": {
+      "genericError": "Terjadi kesalahan",
+      "accountCreated": "Akun berhasil dibuat. Masuk untuk melanjutkan.",
+      "connectionError": "Kesalahan koneksi. Coba lagi.",
+      "registrationClosed": "Registrasi ditutup. Minta admin menambahkan anggota tim dari Settings.",
+      "setupLoadError": "Tidak dapat memeriksa status setup."
+    }
+  },
+  "forms": {
+    "campaignName": {
+      "label": "Nama Kampanye",
+      "placeholder": "Kampanye Januari"
+    },
+    "whatsappAccount": {
+      "label": "Akun WhatsApp",
+      "placeholder": "Pilih WhatsApp"
+    },
+    "recipients": {
+      "label": "Penerima",
+      "placeholder": "Pilih daftar"
+    },
+    "minInterval": {
+      "label": "Waktu minimum antar pengiriman (detik)"
+    },
+    "maxInterval": {
+      "label": "Waktu maksimum antar pengiriman (detik)"
+    },
+    "message": {
+      "label": "Pesan"
+    },
+    "listName": {
+      "label": "Nama",
+      "placeholder": "Calon Pelanggan Januari"
+    },
+    "listDescription": {
+      "label": "Deskripsi (opsional)",
+      "placeholder": "Calon pelanggan potensial dari Januari"
+    },
+    "contactFullName": {
+      "label": "Nama Lengkap",
+      "placeholder": "John Smith"
+    },
+    "contactFirstName": {
+      "label": "Nama Depan (opsional)",
+      "placeholder": "John"
+    },
+    "contactPhone": {
+      "label": "Telepon",
+      "placeholder": "14155552671"
+    },
+    "connectionName": {
+      "label": "Nama WhatsApp",
+      "placeholder": "Misal: WhatsApp Pribadi, WhatsApp Bisnis..."
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "you@email.com"
+    },
+    "password": {
+      "label": "Kata Sandi",
+      "placeholder": "••••••••"
+    },
+    "fullName": {
+      "label": "Nama Lengkap",
+      "placeholder": "Nama Anda"
+    }
+  },
+  "validation": {
+    "campaignNameRequired": "Nama kampanye wajib diisi",
+    "whatsappRequired": "Pilih akun WhatsApp",
+    "listRequired": "Pilih daftar penerima",
+    "messageRequired": "Masukkan pesan",
+    "intervalInvalid": "Waktu minimum harus lebih kecil dari waktu maksimum",
+    "emailRequired": "Email wajib diisi",
+    "emailInvalid": "Email tidak valid",
+    "passwordRequired": "Kata sandi wajib diisi",
+    "passwordMinLength": "Kata sandi minimal 6 karakter",
+    "nameRequired": "Nama wajib diisi",
+    "fillRequiredFields": "Silakan isi semua kolom yang wajib diisi"
+  },
+  "common": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "create": "Buat",
+    "add": "Tambah",
+    "edit": "Sunting",
+    "back": "Kembali",
+    "search": "Cari",
+    "previous": "Sebelumnya",
+    "next": "Selanjutnya",
+    "loading": "Memuat...",
+    "retry": "Coba lagi"
+  },
+  "toasts": {
+    "campaignCreated": "Kampanye berhasil dibuat!",
+    "campaignDeleted": "Kampanye berhasil dihapus!",
+    "campaignDeleteError": "Tidak dapat menghapus kampanye ini.",
+    "campaignDeletedShort": "Kampanye dihapus",
+    "campaignDeletedActiveError": "Tidak dapat menghapus kampanye ini. Mungkin sedang aktif.",
+    "campaignStarted": "Kampanye berhasil dimulai!",
+    "campaignStartError": "Tidak dapat memulai kampanye.",
+    "campaignStartErrorConnection": "Tidak dapat memulai kampanye. Periksa apakah WhatsApp terhubung.",
+    "campaignPaused": "Kampanye berhasil dijeda!",
+    "campaignPauseError": "Tidak dapat menjeda kampanye.",
+    "campaignResumed": "Kampanye berhasil dilanjutkan!",
+    "campaignResumeError": "Tidak dapat melanjutkan kampanye.",
+    "messageRequiredFirst": "Masukkan pesan terlebih dahulu",
+    "variationsCreated": "Versi berhasil dibuat!",
+    "variationsError": "Tidak dapat membuat versi alternatif.",
+    "variationsSaveError": "Tidak dapat menyimpan pesan.",
+    "listCreated": "Daftar berhasil dibuat!",
+    "listCreatedWithImport": "Daftar dibuat dan kontak berhasil diimpor!",
+    "listCreateError": "Tidak dapat membuat daftar",
+    "listCreatedShort": "Daftar dibuat",
+    "listDeleted": "Daftar berhasil dihapus!",
+    "listDeleteError": "Tidak dapat menghapus daftar ini. Periksa apakah ada kampanye aktif yang menggunakannya.",
+    "listDeleteGenericError": "Tidak dapat menghapus daftar ini",
+    "contactsImported": "{count} kontak berhasil diimpor!",
+    "importError": "Kesalahan saat mengimpor",
+    "contactAdded": "Kontak berhasil ditambahkan!",
+    "contactAddError": "Kesalahan saat menambahkan kontak",
+    "contactUpdated": "Kontak berhasil diperbarui!",
+    "contactUpdateError": "Kesalahan saat memperbarui kontak",
+    "contactDeleted": "Kontak berhasil dihapus",
+    "contactDeleteError": "Kesalahan saat menghapus kontak",
+    "listUpdated": "Daftar berhasil diperbarui!",
+    "listUpdateError": "Tidak dapat memperbarui daftar ini",
+    "whatsappAdded": "WhatsApp berhasil ditambahkan!",
+    "whatsappAddError": "Tidak dapat menambahkan WhatsApp ini. Coba nama lain.",
+    "whatsappRenamed": "Nama WhatsApp berhasil diubah!",
+    "whatsappRenameError": "Tidak dapat menyimpan perubahan.",
+    "whatsappRemoved": "WhatsApp berhasil dihapus",
+    "whatsappRemoveError": "Kesalahan saat menghapus",
+    "whatsappConnected": "WhatsApp berhasil terhubung!",
+    "whatsappConnectError": "Kesalahan saat menghubungkan",
+    "whatsappDisconnectedRestart": "{count} WhatsApp(s) terputus setelah server di-restart. Klik \"Hubungkan\" untuk memulihkan.",
+    "profileUpdated": "Profil berhasil diperbarui!",
+    "noChangesToSave": "Tidak ada perubahan untuk disimpan",
+    "accountCreated": "Akun berhasil dibuat! Masuk untuk melanjutkan.",
+    "retryQueued": "{count} pesan dikembalikan ke antrian"
+  },
+  "errorState": {
+    "defaultTitle": "Kesalahan saat memuat data",
+    "defaultDescription": "Tidak dapat memuat data. Coba lagi.",
+    "retry": "Coba lagi"
+  },
+  "settings": {
+    "pageTitle": "Pengaturan",
+    "pageDescription": "Kelola fitur opsional untuk instalasi Anda.",
+    "openAiCard": {
+      "title": "OpenAI untuk variasi",
+      "description": "Kunci tetap berada di server dan hanya digunakan saat Anda meminta variasi.",
+      "optionalVariations": "Variasi bersifat opsional. Tanpa kunci yang dikonfigurasi, kampanye akan mengirim pesan asli apa adanya.",
+      "statusLabel": "Status:",
+      "configuredStatus": "dikonfigurasi ({source})",
+      "notConfiguredStatus": "belum dikonfigurasi",
+      "environmentSource": "lingkungan",
+      "savedSource": "tersimpan terenkripsi",
+      "apiKeyLabel": "API Key OpenAI",
+      "apiKeyPlaceholderConfigured": "Kunci saat ini disembunyikan",
+      "apiKeyPlaceholderEmpty": "sk-...",
+      "modelLabel": "Model",
+      "modelHelp": "Model default menyeimbangkan biaya dan kualitas untuk pesan pendek.",
+      "removeDialog": {
+        "title": "Hapus Kunci OpenAI",
+        "description": "Kunci API yang tersimpan akan dihapus secara permanen.",
+        "cancel": "Batal",
+        "confirm": "Hapus Kunci"
+      }
+    },
+    "actions": {
+      "removeSavedKey": "Hapus kunci tersimpan",
+      "save": "Simpan"
+    },
+    "toasts": {
+      "loadError": "Tidak dapat memuat pengaturan.",
+      "saveError": "Tidak dapat menyimpan pengaturan.",
+      "invalidApiKey": "Kunci OpenAI harus dimulai dengan sk-.",
+      "saved": "Pengaturan OpenAI disimpan.",
+      "connectionError": "Kesalahan koneksi saat menyimpan pengaturan.",
+      "usingEnvironmentKey": "Menggunakan kunci yang dikonfigurasi di lingkungan.",
+      "removed": "Kunci dihapus.",
+      "removeError": "Tidak dapat menghapus kunci.",
+      "teamLoadError": "Tidak dapat memuat anggota tim.",
+      "teamInvalidInput": "Masukkan email dan kata sandi minimal 6 karakter.",
+      "teamSaveError": "Tidak dapat menambahkan anggota tim.",
+      "teamMemberAdded": "Anggota tim ditambahkan.",
+      "teamRemoveError": "Tidak dapat menghapus anggota tim.",
+      "teamMemberRemoved": "Anggota tim dihapus."
+    },
+    "whatsappCard": {
+      "title": "Koneksi WhatsApp",
+      "description": "Kelola nomor pengirim."
+    },
+    "teamCard": {
+      "title": "Anggota tim",
+      "description": "Tambahkan orang yang dapat mengakses instalasi OpenZap ini.",
+      "addMember": "Tambah anggota",
+      "adminOnly": "Hanya admin yang dapat menambah atau menghapus anggota tim.",
+      "you": "(Anda)",
+      "active": "Aktif",
+      "removeAriaLabel": "Hapus {email}",
+      "table": {
+        "member": "Anggota",
+        "role": "Peran",
+        "status": "Status",
+        "added": "Ditambahkan",
+        "actions": "Aksi"
+      },
+      "roles": {
+        "admin": "Admin",
+        "member": "Anggota"
+      },
+      "dialog": {
+        "title": "Tambah anggota tim",
+        "description": "Buat akun lokal untuk orang yang perlu mengakses instalasi ini.",
+        "nameLabel": "Nama lengkap",
+        "namePlaceholder": "Ana Paula",
+        "emailLabel": "Email",
+        "emailPlaceholder": "ana@perusahaan.com",
+        "roleLabel": "Peran",
+        "passwordLabel": "Kata sandi awal",
+        "passwordPlaceholder": "Minimal 6 karakter",
+        "passwordHelp": "Bagikan kata sandi ini dengan aman. Anggota dapat mengubah detail profil setelah masuk.",
+        "cancel": "Batal",
+        "create": "Buat anggota"
+      },
+      "removeDialog": {
+        "title": "Hapus anggota tim?",
+        "description": "Ini akan menghapus {name} ({email}) dari instalasi OpenZap ini. Mereka tidak akan bisa masuk lagi.",
+        "fallbackDescription": "Anggota ini tidak akan bisa mengakses instalasi OpenZap ini lagi.",
+        "cancel": "Batal",
+        "confirm": "Hapus anggota",
+        "errors": {
+          "selfRemove": "Anda tidak dapat menghapus akun sendiri.",
+          "lastAdmin": "Tambahkan admin lain sebelum menghapus anggota ini.",
+          "memberHasData": "Anggota ini memiliki daftar, kampanye, atau koneksi WhatsApp. Alihkan atau hapus data tersebut sebelum menghapus akun.",
+          "notFound": "Anggota tim ini sudah tidak ada.",
+          "sessionInvalid": "Sesi Anda tidak lagi valid. Masuk lagi."
+        }
+      }
+    }
+  },
+  "messageEditor": {
+    "placeholder": "Tulis pesan Anda...",
+    "bold": "Tebal",
+    "italic": "Miring",
+    "bulletList": "Daftar berpoin",
+    "orderedList": "Daftar bernomor",
+    "variables": "Variabel:",
+    "insertVariable": "Sisipkan variabel",
+    "noVariables": "Tidak ada variabel"
+  },
+  "developers": {
+    "pageTitle": "Pengembang",
+    "pageDescription": "Kelola kunci API dan jelajahi referensi REST API",
+    "tabs": {
+      "apiKeys": "Kunci API",
+      "reference": "Referensi"
+    },
+    "apiKeys": {
+      "title": "Kunci API",
+      "description": "Kunci mengautentikasi permintaan ke REST API OpenZap",
+      "createButton": "Buat Kunci API",
+      "empty": "Belum ada kunci API. Buat satu untuk mulai mengintegrasikan.",
+      "emptyTitle": "Belum ada kunci API",
+      "emptyHint": "Buat kunci untuk mulai berintegrasi dengan OpenZap."
+    },
+    "table": {
+      "name": "Nama",
+      "role": "Peran",
+      "prefix": "Prefiks",
+      "lastUsed": "Terakhir digunakan",
+      "created": "Dibuat",
+      "status": "Status",
+      "actions": "Tindakan",
+      "never": "Tidak pernah"
+    },
+    "roles": {
+      "admin": "Admin",
+      "operator": "Operator"
+    },
+    "status": {
+      "active": "Aktif",
+      "revoked": "Dicabut"
+    },
+    "actions": {
+      "revoke": "Cabut",
+      "deleteAriaLabel": "Hapus kunci API",
+      "revealAriaLabel": "Lihat kunci API"
+    },
+    "createDialog": {
+      "title": "Buat Kunci API",
+      "description": "Beri nama kunci ini dan pilih tingkat aksesnya.",
+      "nameLabel": "Nama Kunci",
+      "namePlaceholder": "Integrasi Saya",
+      "roleLabel": "Peran",
+      "roleOperator": "Operator (kirim pesan)",
+      "roleAdmin": "Admin (akses penuh)",
+      "roleOperatorHelp": "Dapat mengirim pesan dan mengelola sesi. Tidak dapat mengelola pengguna atau kunci API.",
+      "roleAdminHelp": "Akses penuh ke semua endpoint, termasuk manajemen pengguna dan kunci.",
+      "apiKeyLabel": "Kunci API baru Anda",
+      "saveWarning": "Simpan kunci ini sekarang",
+      "saveWarningDetail": "Kunci ini tidak akan ditampilkan lagi. Simpan di tempat yang aman.",
+      "done": "Selesai",
+      "cancel": "Batal",
+      "create": "Buat Kunci"
+    },
+    "deleteDialog": {
+      "title": "Hapus Kunci API",
+      "description": "Kunci ini akan dihapus secara permanen dan integrasi akan berhenti bekerja.",
+      "cancel": "Batal",
+      "confirm": "Hapus Kunci",
+      "typeInstruction": "Ketik {word} untuk konfirmasi:",
+      "typeWord": "HAPUS"
+    },
+    "toasts": {
+      "loadError": "Tidak dapat memuat kunci API.",
+      "nameRequired": "Nama kunci diperlukan.",
+      "createError": "Tidak dapat membuat kunci API.",
+      "revoked": "Kunci API dicabut.",
+      "revokeError": "Tidak dapat mencabut kunci ini.",
+      "deleted": "Kunci API dihapus.",
+      "deleteError": "Tidak dapat menghapus kunci ini."
+    },
+    "reference": {
+      "baseUrlTitle": "URL Dasar API",
+      "baseUrlDescription": "Semua endpoint relatif terhadap URL dasar ini",
+      "baseUrlNotConfigured": "Atur NEXT_PUBLIC_API_URL di lingkungan Anda untuk menampilkan URL dasar API di sini. Contoh: http://server-anda:2785/api",
+      "authTitle": "Autentikasi",
+      "authDescription": "Sertakan kunci API Anda di setiap permintaan menggunakan salah satu header berikut",
+      "authHeader": "Header permintaan",
+      "quickStartTitle": "Mulai Cepat",
+      "quickStartDescription": "Panggilan API umum menggunakan curl",
+      "example1Title": "Daftar sesi",
+      "example2Title": "Kirim pesan teks",
+      "example3Title": "Daftar webhook",
+      "swaggerTitle": "Referensi API Lengkap",
+      "swaggerDescription": "Jelajahi dan coba semua endpoint secara interaktif",
+      "openSwagger": "Buka Referensi API",
+      "openDirectDocs": "Buka docs langsung",
+      "swaggerNote": "Referensi interaktif memuat spesifikasi OpenAPI dari server API yang sedang berjalan."
+    },
+    "revokeDialog": {
+      "title": "Cabut Kunci API",
+      "description": "Mencabut kunci ini akan segera memblokir semua permintaan yang menggunakannya.",
+      "typeInstruction": "Ketik {word} untuk konfirmasi:",
+      "typeWord": "CABUT",
+      "cancel": "Batal",
+      "confirm": "Cabut Kunci"
+    },
+    "apiRefCard": {
+      "title": "Referensi API",
+      "subtitle": "Dokumentasi REST API",
+      "description": "Integrasikan OpenZap di aplikasi Anda. Kirim pesan dan konfigurasikan webhook via HTTP.",
+      "cta": "Lihat Dokumentasi"
+    },
+    "revealDialog": {
+      "title": "Lihat Kunci API",
+      "description": "Masukkan kata sandi untuk menampilkan kunci lengkap.",
+      "passwordPlaceholder": "Kata sandi Anda",
+      "wrongPassword": "Kata sandi salah.",
+      "notStored": "Kunci ini dibuat sebelum fitur ini tersedia. Hapus dan buat ulang untuk mengaktifkannya.",
+      "error": "Tidak dapat menampilkan kunci.",
+      "saveWarning": "Salin kunci ini sekarang — tidak akan ditampilkan lagi.",
+      "done": "Selesai",
+      "cancel": "Batal",
+      "confirm": "Tampilkan Kunci"
+    }
+  }
+}
